@@ -349,9 +349,9 @@ CI performs the following steps:
 
 This verifies that the pipeline works in a clean Linux container rather than only in the local development environment.
 
-## Power BI next step
+## Power BI dashboard
 
-The intended Power BI source is the final mart:
+The Power BI dashboard uses the final analytical mart:
 
 ```text
 mart_housing_affordability
@@ -363,15 +363,22 @@ It is stored in:
 data/warehouse/ottawa_housing.duckdb
 ```
 
-Suggested dashboard areas:
+The dashboard includes:
 
 - Overview KPIs
-- Rent and CPI trends
+- Rent trends by year, unit type, and structure type
+- Rent growth compared with CPI growth
 - Rent burden over time
-- Rent burden by structure type and unit type
+- Inflation-adjusted rent comparisons
 - Methodology and data limitations
 
-If a direct DuckDB connection is unavailable in Power BI, export the mart to Parquet or CSV and use that exported relation as the dashboard source.
+The Power BI report file is available here:
+
+[Download the Ottawa Housing Power BI dashboard](Dashboard.pbix)
+
+The report connects to DuckDB through the `Ottawa Housing` ODBC data source. To open it on another machine, configure an ODBC DSN that points to the local warehouse path, or export `mart_housing_affordability` to Parquet or CSV and update the report's data source.
+
+The income measure is an area-level median after-tax income benchmark, not student-specific income. The dashboard should therefore be interpreted as a general housing affordability analysis rather than an exact measure of student affordability.
 
 ## Project status
 
@@ -389,6 +396,5 @@ Completed:
 
 Next:
 
-- Build the Power BI dashboard
 - Add dashboard screenshots and final presentation polish
 - Consider forecasting or machine learning after the analytical foundation is complete
