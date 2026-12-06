@@ -1,0 +1,38 @@
+version: 2
+
+models:
+  - name: mart_rent_features
+    description: >
+      Leakage-safe annual features for forecasting next-year rent growth.
+
+    columns:
+      - name: reference_year
+        data_tests:
+          - not_null
+
+      - name: geography
+        data_tests:
+          - not_null
+
+      - name: structure_type
+        data_tests:
+          - not_null
+
+      - name: unit_type
+        data_tests:
+          - not_null
+
+      - name: rent_growth_percent
+        data_tests:
+          - not_null
+
+      - name: target_rent_growth_next
+        description: Rent growth for the following consecutive year.
+
+      - name: year_gap_ok
+        description: True when the next observed row is exactly one year later.
+
+      - name: is_forecast_row
+        description: True for the latest row of each entity.
+        data_tests:
+          - not_null
