@@ -14,7 +14,12 @@ The project is designed to demonstrate practical data engineering and analytics 
 - Dockerized execution
 - GitHub Actions CI
 
-The detailed engineering walkthrough is available in [`ELT/ELT_development.md`](ELT/ELT_development.md).
+The detailed engineering walkthrough is available in
+[`docs/ELT_development.md`](docs/ELT_development.md).
+
+Project documentation is organized under [`docs/`](docs/), including the
+[ML forecasting plan](docs/ml/PLAN_forecasting_mlops.md) and
+[ML data audit](docs/ml/data_audit.md).
 
 ## Project question
 
@@ -80,8 +85,18 @@ The StatCan downloads may return HTTP 403 responses from some Docker or CI netwo
 ```text
 ottawa-housing-de/
 ├── README.md
-├── ELT/
-│   └── ELT_development.md
+├── docs/
+│   ├── README.md
+│   ├── ELT_development.md
+│   └── ml/
+│       ├── PLAN_forecasting_mlops.md
+│       └── data_audit.md
+├── powerbi/
+│   └── Dashboard.pbix
+├── ml/
+│   └── config.yaml
+├── scripts/
+│   └── ml_data_audit.py
 ├── Dockerfile
 ├── docker-compose.yml
 ├── .dockerignore
@@ -374,7 +389,7 @@ The dashboard includes:
 
 The Power BI report file is available here:
 
-[Download the Ottawa Housing Power BI dashboard](Dashboard.pbix)
+[Download the Ottawa Housing Power BI dashboard](powerbi/Dashboard.pbix)
 
 The report connects to DuckDB through the `Ottawa Housing` ODBC data source. To open it on another machine, configure an ODBC DSN that points to the local warehouse path, or export `mart_housing_affordability` to Parquet or CSV and update the report's data source.
 

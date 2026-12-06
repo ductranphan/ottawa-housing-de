@@ -1,7 +1,12 @@
 
+    
+
+    create  table
+      "ottawa_housing"."main"."stg_cmhc_rents__dbt_tmp"
   
-  create view "ottawa_housing"."main"."stg_cmhc_rents__dbt_tmp" as (
-    select
+    
+    as (
+      select
     cast(reference_year as integer) as reference_year,
     cast(geography as varchar) as geography,
     cast(structure_type as varchar) as structure_type,
@@ -12,4 +17,6 @@
 from read_parquet(
     'data/bronze/cmhc/rental_market/rents.parquet'
 )
-  );
+    );
+    
+  

@@ -1,7 +1,12 @@
 
+    
+
+    create  table
+      "ottawa_housing"."main"."mart_housing_affordability__dbt_tmp"
   
-  create view "ottawa_housing"."main"."mart_housing_affordability__dbt_tmp" as (
-    with rents as (
+    
+    as (
+      with rents as (
 
     select
         reference_year,
@@ -77,4 +82,6 @@ inner join cpi
     on rents.reference_year = cpi.reference_year
 inner join income
     on rents.reference_year = income.reference_year
-  );
+    );
+    
+  

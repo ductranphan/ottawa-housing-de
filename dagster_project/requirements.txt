@@ -5,3 +5,10 @@ pandas
 pyarrow
 requests
 dbt-duckdb
+scikit-learn
+statsmodels
+scipy
+mlflow
+matplotlib
+pyyaml
+

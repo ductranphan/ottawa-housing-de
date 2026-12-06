@@ -4741,3 +4741,1465 @@ having count(*) > 1
 [0m18:28:11.038767 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000208737E4EC0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020873533CB0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002087372A810>]}
 [0m18:28:11.039305 [debug] [MainThread]: Flushing usage events
 [0m18:28:11.865248 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m17:01:33.479691 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DA402B9940>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DA42943ED0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DA42943B10>]}
+
+
+============================== 17:01:33.489827 | 8c2efa11-5496-4bac-bab5-1635c605fadd ==============================
+[0m17:01:33.489827 [info ] [MainThread]: Running with dbt=1.12.6
+[0m17:01:33.490516 [debug] [MainThread]: running dbt with arguments {'warn_error': 'None', 'printer_width': '80', 'hints_enabled': 'True', 'log_path': 'dbt_project\\logs', 'profiles_dir': 'dbt_project', 'log_format': 'default', 'static_parser': 'True', 'log_cache_events': 'False', 'no_print': 'None', 'target_path': 'None', 'use_experimental_parser': 'False', 'introspect': 'True', 'empty': 'False', 'send_anonymous_usage_stats': 'True', 'version_check': 'True', 'quiet': 'False', 'cache_selected_only': 'False', 'use_colors': 'True', 'partial_parse': 'False', 'maximum_seed_size_mib': '1', 'debug': 'False', 'indirect_selection': 'eager', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'write_json': 'True', 'invocation_command': 'dbt build --project-dir dbt_project --profiles-dir dbt_project --no-partial-parse', 'fail_fast': 'False'}
+[0m17:01:34.188473 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '8c2efa11-5496-4bac-bab5-1635c605fadd', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DA407B6C40>]}
+[0m17:01:34.249079 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '8c2efa11-5496-4bac-bab5-1635c605fadd', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DA42F7ACF0>]}
+[0m17:01:34.267466 [info ] [MainThread]: Registered adapter: duckdb=1.11.1
+[0m17:01:35.010825 [debug] [MainThread]: checksum: 5d866d56c0e1304b2d4504dc07606511a971dae58fb2a561a1d9c8a4f5a18708, vars: {}, profile: ottawa_housing, target: dev, version: 1.12.6
+[0m17:01:35.012395 [debug] [MainThread]: Partial parsing not enabled
+[0m17:01:38.999513 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '8c2efa11-5496-4bac-bab5-1635c605fadd', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DA4358D550>]}
+[0m17:01:39.093256 [debug] [MainThread]: Wrote artifact WritableManifest to dbt_project\target\manifest.json
+[0m17:01:39.134119 [debug] [MainThread]: Wrote artifact SemanticManifest to dbt_project\target\semantic_manifest.json
+[0m17:01:39.212535 [debug] [MainThread]: Wrote artifact OsiDocument to dbt_project\target\osi_document.json
+[0m17:01:39.338286 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '8c2efa11-5496-4bac-bab5-1635c605fadd', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DA439D34D0>]}
+[0m17:01:39.339767 [info ] [MainThread]: Found 5 models, 20 data tests, 511 macros
+[0m17:01:39.350991 [info ] [MainThread]: 
+[0m17:01:39.352339 [info ] [MainThread]: Concurrency: 1 threads (target='dev')
+[0m17:01:39.353630 [info ] [MainThread]: 
+[0m17:01:39.356648 [debug] [MainThread]: Acquiring new duckdb connection 'master'
+[0m17:01:39.369756 [debug] [ThreadPool]: Acquiring new duckdb connection 'list_ottawa_housing'
+[0m17:01:45.870789 [debug] [ThreadPool]: Using duckdb connection "list_ottawa_housing"
+[0m17:01:45.871290 [debug] [ThreadPool]: On list_ottawa_housing: /* {"app": "dbt", "dbt_version": "1.12.6", "profile_name": "ottawa_housing", "target_name": "dev", "connection_name": "list_ottawa_housing"} */
+
+    
+    select schema_name
+    from system.information_schema.schemata
+    
+    where lower(catalog_name) = '"ottawa_housing"'
+    
+  
+  
+[0m17:01:45.871559 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m17:01:46.053497 [debug] [ThreadPool]: SQL status: OK in 0.182 seconds
+[0m17:01:46.055742 [debug] [ThreadPool]: On list_ottawa_housing: Close
+[0m17:01:46.057233 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_ottawa_housing, now create_ottawa_housing_main)
+[0m17:01:46.057989 [debug] [ThreadPool]: Creating schema "database: "ottawa_housing"
+schema: "main"
+"
+[0m17:01:46.064944 [debug] [ThreadPool]: Using duckdb connection "create_ottawa_housing_main"
+[0m17:01:46.065487 [debug] [ThreadPool]: On create_ottawa_housing_main: /* {"app": "dbt", "dbt_version": "1.12.6", "profile_name": "ottawa_housing", "target_name": "dev", "connection_name": "create_ottawa_housing_main"} */
+
+    
+        select type from duckdb_databases()
+        where lower(database_name)='ottawa_housing'
+        and type != 'duckdb'
+    
+  
+[0m17:01:46.065832 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m17:01:46.068564 [debug] [ThreadPool]: SQL status: OK in 0.003 seconds
+[0m17:01:46.070028 [debug] [ThreadPool]: Using duckdb connection "create_ottawa_housing_main"
+[0m17:01:46.070385 [debug] [ThreadPool]: On create_ottawa_housing_main: BEGIN
+[0m17:01:46.071179 [debug] [ThreadPool]: SQL status: OK in 0.000 seconds
+[0m17:01:46.071624 [debug] [ThreadPool]: Using duckdb connection "create_ottawa_housing_main"
+[0m17:01:46.072062 [debug] [ThreadPool]: On create_ottawa_housing_main: /* {"app": "dbt", "dbt_version": "1.12.6", "profile_name": "ottawa_housing", "target_name": "dev", "connection_name": "create_ottawa_housing_main"} */
+
+    
+    
+        create schema if not exists "ottawa_housing"."main"
+    
+[0m17:01:46.073854 [debug] [ThreadPool]: SQL status: OK in 0.001 seconds
+[0m17:01:46.074716 [debug] [ThreadPool]: On create_ottawa_housing_main: COMMIT
+[0m17:01:46.075006 [debug] [ThreadPool]: Using duckdb connection "create_ottawa_housing_main"
+[0m17:01:46.075298 [debug] [ThreadPool]: On create_ottawa_housing_main: COMMIT
+[0m17:01:46.076256 [debug] [ThreadPool]: SQL status: OK in 0.001 seconds
+[0m17:01:46.076753 [debug] [ThreadPool]: On create_ottawa_housing_main: Close
+[0m17:01:46.079453 [debug] [ThreadPool]: Acquiring new duckdb connection 'list_ottawa_housing_main'
+[0m17:01:46.086079 [debug] [ThreadPool]: Using duckdb connection "list_ottawa_housing_main"
+[0m17:01:46.086636 [debug] [ThreadPool]: On list_ottawa_housing_main: BEGIN
+[0m17:01:46.086955 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m17:01:46.087612 [debug] [ThreadPool]: SQL status: OK in 0.001 seconds
+[0m17:01:46.087862 [debug] [ThreadPool]: Using duckdb connection "list_ottawa_housing_main"
+[0m17:01:46.088070 [debug] [ThreadPool]: On list_ottawa_housing_main: /* {"app": "dbt", "dbt_version": "1.12.6", "profile_name": "ottawa_housing", "target_name": "dev", "connection_name": "list_ottawa_housing_main"} */
+select
+      'ottawa_housing' as database,
+      table_name as name,
+      table_schema as schema,
+      CASE table_type
+        WHEN 'BASE TABLE' THEN 'table'
+        WHEN 'VIEW' THEN 'view'
+        WHEN 'LOCAL TEMPORARY' THEN 'table'
+        END as type
+    from system.information_schema.tables
+    where lower(table_schema) = 'main'
+    and lower(table_catalog) = 'ottawa_housing'
+  
+[0m17:01:46.113246 [debug] [ThreadPool]: SQL status: OK in 0.025 seconds
+[0m17:01:46.115527 [debug] [ThreadPool]: On list_ottawa_housing_main: ROLLBACK
+[0m17:01:46.116453 [debug] [ThreadPool]: On list_ottawa_housing_main: Close
+[0m17:01:46.118943 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '8c2efa11-5496-4bac-bab5-1635c605fadd', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DA43AB5630>]}
+[0m17:01:46.119875 [debug] [MainThread]: Using duckdb connection "master"
+[0m17:01:46.120197 [debug] [MainThread]: On master: BEGIN
+[0m17:01:46.120417 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m17:01:46.121150 [debug] [MainThread]: SQL status: OK in 0.001 seconds
+[0m17:01:46.121440 [debug] [MainThread]: On master: COMMIT
+[0m17:01:46.121646 [debug] [MainThread]: Using duckdb connection "master"
+[0m17:01:46.121829 [debug] [MainThread]: On master: COMMIT
+[0m17:01:46.122417 [debug] [MainThread]: SQL status: OK in 0.000 seconds
+[0m17:01:46.122844 [debug] [MainThread]: On master: Close
+[0m17:01:46.133556 [debug] [Thread-1 (]: Began running node model.ottawa_housing.stg_cmhc_rents
+[0m17:01:46.134167 [info ] [Thread-1 (]: 1 of 25 START sql table model main.stg_cmhc_rents .............................. [RUN]
+[0m17:01:46.135339 [debug] [Thread-1 (]: Acquiring new duckdb connection 'model.ottawa_housing.stg_cmhc_rents'
+[0m17:01:46.135773 [debug] [Thread-1 (]: Began compiling node model.ottawa_housing.stg_cmhc_rents
+[0m17:01:46.140662 [debug] [Thread-1 (]: Writing injected SQL for node "model.ottawa_housing.stg_cmhc_rents"
+[0m17:01:46.142618 [debug] [Thread-1 (]: Began executing node model.ottawa_housing.stg_cmhc_rents
+[0m17:01:46.144281 [debug] [Thread-1 (]: Using duckdb connection "model.ottawa_housing.stg_cmhc_rents"
+[0m17:01:46.144846 [debug] [Thread-1 (]: On model.ottawa_housing.stg_cmhc_rents: /* {"app": "dbt", "dbt_version": "1.12.6", "profile_name": "ottawa_housing", "target_name": "dev", "node_id": "model.ottawa_housing.stg_cmhc_rents"} */
+select database_name, type from duckdb_databases()
+[0m17:01:46.145241 [debug] [Thread-1 (]: Opening a new connection, currently in state init
+[0m17:01:46.147671 [debug] [Thread-1 (]: SQL status: OK in 0.002 seconds
+[0m17:01:46.149793 [debug] [Thread-1 (]: Using duckdb connection "model.ottawa_housing.stg_cmhc_rents"
+[0m17:01:46.150567 [debug] [Thread-1 (]: On model.ottawa_housing.stg_cmhc_rents: /* {"app": "dbt", "dbt_version": "1.12.6", "profile_name": "ottawa_housing", "target_name": "dev", "node_id": "model.ottawa_housing.stg_cmhc_rents"} */
+
+                    select table_name, constraint_type from duckdb_constraints()
+                    where lower(database_name) = lower('ottawa_housing')
+                      and lower(schema_name) = lower('main')
+                      and constraint_type in ('PRIMARY KEY', 'UNIQUE', 'FOREIGN KEY')
+                    
+[0m17:01:46.154362 [debug] [Thread-1 (]: SQL status: OK in 0.003 seconds
+[0m17:01:46.207417 [debug] [Thread-1 (]: Writing runtime sql for node "model.ottawa_housing.stg_cmhc_rents"
+[0m17:01:46.208708 [debug] [Thread-1 (]: Using duckdb connection "model.ottawa_housing.stg_cmhc_rents"
+[0m17:01:46.209072 [debug] [Thread-1 (]: On model.ottawa_housing.stg_cmhc_rents: BEGIN
+[0m17:01:46.209733 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m17:01:46.210094 [debug] [Thread-1 (]: Using duckdb connection "model.ottawa_housing.stg_cmhc_rents"
+[0m17:01:46.210390 [debug] [Thread-1 (]: On model.ottawa_housing.stg_cmhc_rents: /* {"app": "dbt", "dbt_version": "1.12.6", "profile_name": "ottawa_housing", "target_name": "dev", "node_id": "model.ottawa_housing.stg_cmhc_rents"} */
+
+    
+
+    create  table
+      "ottawa_housing"."main"."stg_cmhc_rents__dbt_tmp"
+  
+    
+    as (
+      select
+    cast(reference_year as integer) as reference_year,
+    cast(geography as varchar) as geography,
+    cast(structure_type as varchar) as structure_type,
+    cast(unit_type as varchar) as unit_type,
+    cast(rent_value as double) as rent_value,
+    cast(vector as varchar) as vector,
+    cast(source as varchar) as source
+from read_parquet(
+    'data/bronze/cmhc/rental_market/rents.parquet'
+)
+    );
+    
+  
+[0m17:01:46.233837 [debug] [Thread-1 (]: SQL status: OK in 0.023 seconds
+[0m17:01:46.238299 [debug] [Thread-1 (]: Using duckdb connection "model.ottawa_housing.stg_cmhc_rents"
+[0m17:01:46.238738 [debug] [Thread-1 (]: On model.ottawa_housing.stg_cmhc_rents: /* {"app": "dbt", "dbt_version": "1.12.6", "profile_name": "ottawa_housing", "target_name": "dev", "node_id": "model.ottawa_housing.stg_cmhc_rents"} */
+
+    SELECT index_name
+    FROM duckdb_indexes()
+    WHERE database_name = 'ottawa_housing'
+      AND schema_name = 'main'
+      AND table_name = 'stg_cmhc_rents'
+  
+[0m17:01:46.240287 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m17:01:46.248286 [debug] [Thread-1 (]: Using duckdb connection "model.ottawa_housing.stg_cmhc_rents"
+[0m17:01:46.248856 [debug] [Thread-1 (]: On model.ottawa_housing.stg_cmhc_rents: /* {"app": "dbt", "dbt_version": "1.12.6", "profile_name": "ottawa_housing", "target_name": "dev", "node_id": "model.ottawa_housing.stg_cmhc_rents"} */
+alter table "ottawa_housing"."main"."stg_cmhc_rents" rename to "stg_cmhc_rents__dbt_backup"
+[0m17:01:46.250075 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m17:01:46.251983 [debug] [Thread-1 (]: Using duckdb connection "model.ottawa_housing.stg_cmhc_rents"
+[0m17:01:46.252304 [debug] [Thread-1 (]: On model.ottawa_housing.stg_cmhc_rents: /* {"app": "dbt", "dbt_version": "1.12.6", "profile_name": "ottawa_housing", "target_name": "dev", "node_id": "model.ottawa_housing.stg_cmhc_rents"} */
+alter table "ottawa_housing"."main"."stg_cmhc_rents__dbt_tmp" rename to "stg_cmhc_rents"
+[0m17:01:46.253101 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m17:01:46.268785 [debug] [Thread-1 (]: On model.ottawa_housing.stg_cmhc_rents: COMMIT
+[0m17:01:46.269222 [debug] [Thread-1 (]: Using duckdb connection "model.ottawa_housing.stg_cmhc_rents"
+[0m17:01:46.269477 [debug] [Thread-1 (]: On model.ottawa_housing.stg_cmhc_rents: COMMIT
+[0m17:01:46.272181 [debug] [Thread-1 (]: SQL status: OK in 0.002 seconds
+[0m17:01:46.277871 [debug] [Thread-1 (]: Using duckdb connection "model.ottawa_housing.stg_cmhc_rents"
+[0m17:01:46.278290 [debug] [Thread-1 (]: On model.ottawa_housing.stg_cmhc_rents: /* {"app": "dbt", "dbt_version": "1.12.6", "profile_name": "ottawa_housing", "target_name": "dev", "node_id": "model.ottawa_housing.stg_cmhc_rents"} */
+
+      drop table if exists "ottawa_housing"."main"."stg_cmhc_rents__dbt_backup" cascade
+    
+[0m17:01:46.280191 [debug] [Thread-1 (]: SQL status: OK in 0.002 seconds
+[0m17:01:46.282302 [debug] [Thread-1 (]: On model.ottawa_housing.stg_cmhc_rents: Close
+[0m17:01:46.285955 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '8c2efa11-5496-4bac-bab5-1635c605fadd', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DA43EBCC80>]}
+[0m17:01:46.286656 [info ] [Thread-1 (]: 1 of 25 OK created sql table model main.stg_cmhc_rents ......................... [[32mOK[0m in 0.15s]
+[0m17:01:46.287509 [debug] [Thread-1 (]: Finished running node model.ottawa_housing.stg_cmhc_rents
+[0m17:01:46.287889 [debug] [Thread-1 (]: Began running node model.ottawa_housing.stg_cpi
+[0m17:01:46.288280 [info ] [Thread-1 (]: 2 of 25 START sql table model main.stg_cpi ..................................... [RUN]
+[0m17:01:46.289040 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.ottawa_housing.stg_cmhc_rents, now model.ottawa_housing.stg_cpi)
+[0m17:01:46.289456 [debug] [Thread-1 (]: Began compiling node model.ottawa_housing.stg_cpi
+[0m17:01:46.290310 [debug] [Thread-1 (]: Writing injected SQL for node "model.ottawa_housing.stg_cpi"
+[0m17:01:46.291365 [debug] [Thread-1 (]: Began executing node model.ottawa_housing.stg_cpi
+[0m17:01:46.294845 [debug] [Thread-1 (]: Writing runtime sql for node "model.ottawa_housing.stg_cpi"
+[0m17:01:46.296348 [debug] [Thread-1 (]: Using duckdb connection "model.ottawa_housing.stg_cpi"
+[0m17:01:46.296756 [debug] [Thread-1 (]: On model.ottawa_housing.stg_cpi: BEGIN
+[0m17:01:46.297013 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m17:01:46.297833 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m17:01:46.298156 [debug] [Thread-1 (]: Using duckdb connection "model.ottawa_housing.stg_cpi"
+[0m17:01:46.298400 [debug] [Thread-1 (]: On model.ottawa_housing.stg_cpi: /* {"app": "dbt", "dbt_version": "1.12.6", "profile_name": "ottawa_housing", "target_name": "dev", "node_id": "model.ottawa_housing.stg_cpi"} */
+
+    
+
+    create  table
+      "ottawa_housing"."main"."stg_cpi__dbt_tmp"
+  
+    
+    as (
+      select
+    cast(reference_date as date) as reference_date,
+    cast(cpi_value as double) as cpi_value,
+    cast(series_id as varchar) as series_id,
+    cast(source as varchar) as source
+from read_parquet(
+    'data/bronze/bank_of_canada/cpi/cpi.parquet'
+)
+    );
+    
+  
+[0m17:01:46.311329 [debug] [Thread-1 (]: SQL status: OK in 0.013 seconds
+[0m17:01:46.313193 [debug] [Thread-1 (]: Using duckdb connection "model.ottawa_housing.stg_cpi"
+[0m17:01:46.313952 [debug] [Thread-1 (]: On model.ottawa_housing.stg_cpi: /* {"app": "dbt", "dbt_version": "1.12.6", "profile_name": "ottawa_housing", "target_name": "dev", "node_id": "model.ottawa_housing.stg_cpi"} */
+
+    SELECT index_name
+    FROM duckdb_indexes()
+    WHERE database_name = 'ottawa_housing'
+      AND schema_name = 'main'
+      AND table_name = 'stg_cpi'
+  
+[0m17:01:46.316000 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m17:01:46.318540 [debug] [Thread-1 (]: Using duckdb connection "model.ottawa_housing.stg_cpi"
+[0m17:01:46.318883 [debug] [Thread-1 (]: On model.ottawa_housing.stg_cpi: /* {"app": "dbt", "dbt_version": "1.12.6", "profile_name": "ottawa_housing", "target_name": "dev", "node_id": "model.ottawa_housing.stg_cpi"} */
+alter table "ottawa_housing"."main"."stg_cpi" rename to "stg_cpi__dbt_backup"
+[0m17:01:46.319678 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m17:01:46.321536 [debug] [Thread-1 (]: Using duckdb connection "model.ottawa_housing.stg_cpi"
+[0m17:01:46.321830 [debug] [Thread-1 (]: On model.ottawa_housing.stg_cpi: /* {"app": "dbt", "dbt_version": "1.12.6", "profile_name": "ottawa_housing", "target_name": "dev", "node_id": "model.ottawa_housing.stg_cpi"} */
+alter table "ottawa_housing"."main"."stg_cpi__dbt_tmp" rename to "stg_cpi"
+[0m17:01:46.323370 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m17:01:46.326458 [debug] [Thread-1 (]: On model.ottawa_housing.stg_cpi: COMMIT
+[0m17:01:46.326857 [debug] [Thread-1 (]: Using duckdb connection "model.ottawa_housing.stg_cpi"
+[0m17:01:46.327189 [debug] [Thread-1 (]: On model.ottawa_housing.stg_cpi: COMMIT
+[0m17:01:46.329618 [debug] [Thread-1 (]: SQL status: OK in 0.002 seconds
+[0m17:01:46.331502 [debug] [Thread-1 (]: Using duckdb connection "model.ottawa_housing.stg_cpi"
+[0m17:01:46.331968 [debug] [Thread-1 (]: On model.ottawa_housing.stg_cpi: /* {"app": "dbt", "dbt_version": "1.12.6", "profile_name": "ottawa_housing", "target_name": "dev", "node_id": "model.ottawa_housing.stg_cpi"} */
+
+      drop table if exists "ottawa_housing"."main"."stg_cpi__dbt_backup" cascade
+    
+[0m17:01:46.333814 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m17:01:46.336157 [debug] [Thread-1 (]: On model.ottawa_housing.stg_cpi: Close
+[0m17:01:46.336815 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '8c2efa11-5496-4bac-bab5-1635c605fadd', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DA43A47050>]}
+[0m17:01:46.337389 [info ] [Thread-1 (]: 2 of 25 OK created sql table model main.stg_cpi ................................ [[32mOK[0m in 0.05s]
+[0m17:01:46.338355 [debug] [Thread-1 (]: Finished running node model.ottawa_housing.stg_cpi
+[0m17:01:46.339122 [debug] [Thread-1 (]: Began running node model.ottawa_housing.stg_income
+[0m17:01:46.340071 [info ] [Thread-1 (]: 3 of 25 START sql table model main.stg_income .................................. [RUN]
+[0m17:01:46.340872 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.ottawa_housing.stg_cpi, now model.ottawa_housing.stg_income)
+[0m17:01:46.341181 [debug] [Thread-1 (]: Began compiling node model.ottawa_housing.stg_income
+[0m17:01:46.342005 [debug] [Thread-1 (]: Writing injected SQL for node "model.ottawa_housing.stg_income"
+[0m17:01:46.343238 [debug] [Thread-1 (]: Began executing node model.ottawa_housing.stg_income
+[0m17:01:46.346308 [debug] [Thread-1 (]: Writing runtime sql for node "model.ottawa_housing.stg_income"
+[0m17:01:46.348001 [debug] [Thread-1 (]: Using duckdb connection "model.ottawa_housing.stg_income"
+[0m17:01:46.348732 [debug] [Thread-1 (]: On model.ottawa_housing.stg_income: BEGIN
+[0m17:01:46.349056 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m17:01:46.349985 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m17:01:46.350306 [debug] [Thread-1 (]: Using duckdb connection "model.ottawa_housing.stg_income"
+[0m17:01:46.350563 [debug] [Thread-1 (]: On model.ottawa_housing.stg_income: /* {"app": "dbt", "dbt_version": "1.12.6", "profile_name": "ottawa_housing", "target_name": "dev", "node_id": "model.ottawa_housing.stg_income"} */
+
+    
+
+    create  table
+      "ottawa_housing"."main"."stg_income__dbt_tmp"
+  
+    
+    as (
+      select
+    cast(reference_year as integer) as reference_year,
+    cast(geography as varchar) as geography,
+    cast(income_concept as varchar) as income_concept,
+    cast(statistic as varchar) as statistic,
+    cast(income_value as double) as income_value,
+    cast(unit as varchar) as unit,
+    cast(vector as varchar) as vector,
+    cast(source as varchar) as source
+from read_parquet(
+    'data/bronze/statcan/income/income.parquet'
+)
+    );
+    
+  
+[0m17:01:46.363165 [debug] [Thread-1 (]: SQL status: OK in 0.012 seconds
+[0m17:01:46.364465 [debug] [Thread-1 (]: Using duckdb connection "model.ottawa_housing.stg_income"
+[0m17:01:46.364925 [debug] [Thread-1 (]: On model.ottawa_housing.stg_income: /* {"app": "dbt", "dbt_version": "1.12.6", "profile_name": "ottawa_housing", "target_name": "dev", "node_id": "model.ottawa_housing.stg_income"} */
+
+    SELECT index_name
+    FROM duckdb_indexes()
+    WHERE database_name = 'ottawa_housing'
+      AND schema_name = 'main'
+      AND table_name = 'stg_income'
+  
+[0m17:01:46.366638 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m17:01:46.371325 [debug] [Thread-1 (]: Using duckdb connection "model.ottawa_housing.stg_income"
+[0m17:01:46.371864 [debug] [Thread-1 (]: On model.ottawa_housing.stg_income: /* {"app": "dbt", "dbt_version": "1.12.6", "profile_name": "ottawa_housing", "target_name": "dev", "node_id": "model.ottawa_housing.stg_income"} */
+alter table "ottawa_housing"."main"."stg_income" rename to "stg_income__dbt_backup"
+[0m17:01:46.372910 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m17:01:46.375189 [debug] [Thread-1 (]: Using duckdb connection "model.ottawa_housing.stg_income"
+[0m17:01:46.375568 [debug] [Thread-1 (]: On model.ottawa_housing.stg_income: /* {"app": "dbt", "dbt_version": "1.12.6", "profile_name": "ottawa_housing", "target_name": "dev", "node_id": "model.ottawa_housing.stg_income"} */
+alter table "ottawa_housing"."main"."stg_income__dbt_tmp" rename to "stg_income"
+[0m17:01:46.376500 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m17:01:46.378732 [debug] [Thread-1 (]: On model.ottawa_housing.stg_income: COMMIT
+[0m17:01:46.379144 [debug] [Thread-1 (]: Using duckdb connection "model.ottawa_housing.stg_income"
+[0m17:01:46.379511 [debug] [Thread-1 (]: On model.ottawa_housing.stg_income: COMMIT
+[0m17:01:46.382426 [debug] [Thread-1 (]: SQL status: OK in 0.002 seconds
+[0m17:01:46.384705 [debug] [Thread-1 (]: Using duckdb connection "model.ottawa_housing.stg_income"
+[0m17:01:46.385161 [debug] [Thread-1 (]: On model.ottawa_housing.stg_income: /* {"app": "dbt", "dbt_version": "1.12.6", "profile_name": "ottawa_housing", "target_name": "dev", "node_id": "model.ottawa_housing.stg_income"} */
+
+      drop table if exists "ottawa_housing"."main"."stg_income__dbt_backup" cascade
+    
+[0m17:01:46.387284 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m17:01:46.389453 [debug] [Thread-1 (]: On model.ottawa_housing.stg_income: Close
+[0m17:01:46.390170 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '8c2efa11-5496-4bac-bab5-1635c605fadd', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DA43AB9390>]}
+[0m17:01:46.390958 [info ] [Thread-1 (]: 3 of 25 OK created sql table model main.stg_income ............................. [[32mOK[0m in 0.05s]
+[0m17:01:46.391810 [debug] [Thread-1 (]: Finished running node model.ottawa_housing.stg_income
+[0m17:01:46.392224 [debug] [Thread-1 (]: Began running node test.ottawa_housing.accepted_values_stg_cmhc_rents_source__cmhc.af3357465d
+[0m17:01:46.392750 [info ] [Thread-1 (]: 4 of 25 START test accepted_values_stg_cmhc_rents_source__cmhc ................. [RUN]
+[0m17:01:46.393806 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.ottawa_housing.stg_income, now test.ottawa_housing.accepted_values_stg_cmhc_rents_source__cmhc.af3357465d)
+[0m17:01:46.394175 [debug] [Thread-1 (]: Began compiling node test.ottawa_housing.accepted_values_stg_cmhc_rents_source__cmhc.af3357465d
+[0m17:01:46.401766 [debug] [Thread-1 (]: Writing injected SQL for node "test.ottawa_housing.accepted_values_stg_cmhc_rents_source__cmhc.af3357465d"
+[0m17:01:46.404103 [debug] [Thread-1 (]: Began executing node test.ottawa_housing.accepted_values_stg_cmhc_rents_source__cmhc.af3357465d
+[0m17:01:46.405347 [debug] [Thread-1 (]: Using duckdb connection "test.ottawa_housing.accepted_values_stg_cmhc_rents_source__cmhc.af3357465d"
+[0m17:01:46.405794 [debug] [Thread-1 (]: On test.ottawa_housing.accepted_values_stg_cmhc_rents_source__cmhc.af3357465d: /* {"app": "dbt", "dbt_version": "1.12.6", "profile_name": "ottawa_housing", "target_name": "dev", "node_id": "test.ottawa_housing.accepted_values_stg_cmhc_rents_source__cmhc.af3357465d"} */
+
+                    select table_name, constraint_type from duckdb_constraints()
+                    where lower(database_name) = lower('ottawa_housing')
+                      and lower(schema_name) = lower('main_dbt_test__audit')
+                      and constraint_type in ('PRIMARY KEY', 'UNIQUE', 'FOREIGN KEY')
+                    
+[0m17:01:46.406103 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m17:01:46.407803 [debug] [Thread-1 (]: SQL status: OK in 0.002 seconds
+[0m17:01:46.426088 [debug] [Thread-1 (]: Writing runtime sql for node "test.ottawa_housing.accepted_values_stg_cmhc_rents_source__cmhc.af3357465d"
+[0m17:01:46.427950 [debug] [Thread-1 (]: Using duckdb connection "test.ottawa_housing.accepted_values_stg_cmhc_rents_source__cmhc.af3357465d"
+[0m17:01:46.428494 [debug] [Thread-1 (]: On test.ottawa_housing.accepted_values_stg_cmhc_rents_source__cmhc.af3357465d: BEGIN
+[0m17:01:46.429254 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m17:01:46.429639 [debug] [Thread-1 (]: Using duckdb connection "test.ottawa_housing.accepted_values_stg_cmhc_rents_source__cmhc.af3357465d"
+[0m17:01:46.430028 [debug] [Thread-1 (]: On test.ottawa_housing.accepted_values_stg_cmhc_rents_source__cmhc.af3357465d: /* {"app": "dbt", "dbt_version": "1.12.6", "profile_name": "ottawa_housing", "target_name": "dev", "node_id": "test.ottawa_housing.accepted_values_stg_cmhc_rents_source__cmhc.af3357465d"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+with all_values as (
+
+    select
+        source as value_field,
+        count(*) as n_records
+
+    from "ottawa_housing"."main"."stg_cmhc_rents"
+    group by source
+
+)
+
+select *
+from all_values
+where value_field not in (
+    'cmhc'
+)
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m17:01:46.436540 [debug] [Thread-1 (]: SQL status: OK in 0.006 seconds
+[0m17:01:46.440431 [debug] [Thread-1 (]: On test.ottawa_housing.accepted_values_stg_cmhc_rents_source__cmhc.af3357465d: ROLLBACK
+[0m17:01:46.441218 [debug] [Thread-1 (]: On test.ottawa_housing.accepted_values_stg_cmhc_rents_source__cmhc.af3357465d: Close
+[0m17:01:46.441807 [info ] [Thread-1 (]: 4 of 25 PASS accepted_values_stg_cmhc_rents_source__cmhc ....................... [[32mPASS[0m in 0.05s]
+[0m17:01:46.442538 [debug] [Thread-1 (]: Finished running node test.ottawa_housing.accepted_values_stg_cmhc_rents_source__cmhc.af3357465d
+[0m17:01:46.442847 [debug] [Thread-1 (]: Began running node test.ottawa_housing.not_null_stg_cmhc_rents_geography.3710fb2858
+[0m17:01:46.443216 [info ] [Thread-1 (]: 5 of 25 START test not_null_stg_cmhc_rents_geography ........................... [RUN]
+[0m17:01:46.443820 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.ottawa_housing.accepted_values_stg_cmhc_rents_source__cmhc.af3357465d, now test.ottawa_housing.not_null_stg_cmhc_rents_geography.3710fb2858)
+[0m17:01:46.444077 [debug] [Thread-1 (]: Began compiling node test.ottawa_housing.not_null_stg_cmhc_rents_geography.3710fb2858
+[0m17:01:46.453624 [debug] [Thread-1 (]: Writing injected SQL for node "test.ottawa_housing.not_null_stg_cmhc_rents_geography.3710fb2858"
+[0m17:01:46.455121 [debug] [Thread-1 (]: Began executing node test.ottawa_housing.not_null_stg_cmhc_rents_geography.3710fb2858
+[0m17:01:46.456686 [debug] [Thread-1 (]: Writing runtime sql for node "test.ottawa_housing.not_null_stg_cmhc_rents_geography.3710fb2858"
+[0m17:01:46.457837 [debug] [Thread-1 (]: Using duckdb connection "test.ottawa_housing.not_null_stg_cmhc_rents_geography.3710fb2858"
+[0m17:01:46.458301 [debug] [Thread-1 (]: On test.ottawa_housing.not_null_stg_cmhc_rents_geography.3710fb2858: BEGIN
+[0m17:01:46.458638 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m17:01:46.459442 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m17:01:46.459784 [debug] [Thread-1 (]: Using duckdb connection "test.ottawa_housing.not_null_stg_cmhc_rents_geography.3710fb2858"
+[0m17:01:46.460146 [debug] [Thread-1 (]: On test.ottawa_housing.not_null_stg_cmhc_rents_geography.3710fb2858: /* {"app": "dbt", "dbt_version": "1.12.6", "profile_name": "ottawa_housing", "target_name": "dev", "node_id": "test.ottawa_housing.not_null_stg_cmhc_rents_geography.3710fb2858"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select geography
+from "ottawa_housing"."main"."stg_cmhc_rents"
+where geography is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m17:01:46.462128 [debug] [Thread-1 (]: SQL status: OK in 0.002 seconds
+[0m17:01:46.464203 [debug] [Thread-1 (]: On test.ottawa_housing.not_null_stg_cmhc_rents_geography.3710fb2858: ROLLBACK
+[0m17:01:46.465343 [debug] [Thread-1 (]: On test.ottawa_housing.not_null_stg_cmhc_rents_geography.3710fb2858: Close
+[0m17:01:46.466154 [info ] [Thread-1 (]: 5 of 25 PASS not_null_stg_cmhc_rents_geography ................................. [[32mPASS[0m in 0.02s]
+[0m17:01:46.467362 [debug] [Thread-1 (]: Finished running node test.ottawa_housing.not_null_stg_cmhc_rents_geography.3710fb2858
+[0m17:01:46.467931 [debug] [Thread-1 (]: Began running node test.ottawa_housing.not_null_stg_cmhc_rents_reference_year.45b1d6fdea
+[0m17:01:46.468549 [info ] [Thread-1 (]: 6 of 25 START test not_null_stg_cmhc_rents_reference_year ...................... [RUN]
+[0m17:01:46.469497 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.ottawa_housing.not_null_stg_cmhc_rents_geography.3710fb2858, now test.ottawa_housing.not_null_stg_cmhc_rents_reference_year.45b1d6fdea)
+[0m17:01:46.470175 [debug] [Thread-1 (]: Began compiling node test.ottawa_housing.not_null_stg_cmhc_rents_reference_year.45b1d6fdea
+[0m17:01:46.474992 [debug] [Thread-1 (]: Writing injected SQL for node "test.ottawa_housing.not_null_stg_cmhc_rents_reference_year.45b1d6fdea"
+[0m17:01:46.476414 [debug] [Thread-1 (]: Began executing node test.ottawa_housing.not_null_stg_cmhc_rents_reference_year.45b1d6fdea
+[0m17:01:46.478250 [debug] [Thread-1 (]: Writing runtime sql for node "test.ottawa_housing.not_null_stg_cmhc_rents_reference_year.45b1d6fdea"
+[0m17:01:46.479788 [debug] [Thread-1 (]: Using duckdb connection "test.ottawa_housing.not_null_stg_cmhc_rents_reference_year.45b1d6fdea"
+[0m17:01:46.480336 [debug] [Thread-1 (]: On test.ottawa_housing.not_null_stg_cmhc_rents_reference_year.45b1d6fdea: BEGIN
+[0m17:01:46.481211 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m17:01:46.482491 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m17:01:46.483017 [debug] [Thread-1 (]: Using duckdb connection "test.ottawa_housing.not_null_stg_cmhc_rents_reference_year.45b1d6fdea"
+[0m17:01:46.483417 [debug] [Thread-1 (]: On test.ottawa_housing.not_null_stg_cmhc_rents_reference_year.45b1d6fdea: /* {"app": "dbt", "dbt_version": "1.12.6", "profile_name": "ottawa_housing", "target_name": "dev", "node_id": "test.ottawa_housing.not_null_stg_cmhc_rents_reference_year.45b1d6fdea"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select reference_year
+from "ottawa_housing"."main"."stg_cmhc_rents"
+where reference_year is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m17:01:46.485501 [debug] [Thread-1 (]: SQL status: OK in 0.002 seconds
+[0m17:01:46.487188 [debug] [Thread-1 (]: On test.ottawa_housing.not_null_stg_cmhc_rents_reference_year.45b1d6fdea: ROLLBACK
+[0m17:01:46.487932 [debug] [Thread-1 (]: On test.ottawa_housing.not_null_stg_cmhc_rents_reference_year.45b1d6fdea: Close
+[0m17:01:46.488516 [info ] [Thread-1 (]: 6 of 25 PASS not_null_stg_cmhc_rents_reference_year ............................ [[32mPASS[0m in 0.02s]
+[0m17:01:46.489215 [debug] [Thread-1 (]: Finished running node test.ottawa_housing.not_null_stg_cmhc_rents_reference_year.45b1d6fdea
+[0m17:01:46.489534 [debug] [Thread-1 (]: Began running node test.ottawa_housing.not_null_stg_cmhc_rents_rent_value.22b892a7e3
+[0m17:01:46.490291 [info ] [Thread-1 (]: 7 of 25 START test not_null_stg_cmhc_rents_rent_value .......................... [RUN]
+[0m17:01:46.491059 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.ottawa_housing.not_null_stg_cmhc_rents_reference_year.45b1d6fdea, now test.ottawa_housing.not_null_stg_cmhc_rents_rent_value.22b892a7e3)
+[0m17:01:46.491353 [debug] [Thread-1 (]: Began compiling node test.ottawa_housing.not_null_stg_cmhc_rents_rent_value.22b892a7e3
+[0m17:01:46.497339 [debug] [Thread-1 (]: Writing injected SQL for node "test.ottawa_housing.not_null_stg_cmhc_rents_rent_value.22b892a7e3"
+[0m17:01:46.499293 [debug] [Thread-1 (]: Began executing node test.ottawa_housing.not_null_stg_cmhc_rents_rent_value.22b892a7e3
+[0m17:01:46.502247 [debug] [Thread-1 (]: Writing runtime sql for node "test.ottawa_housing.not_null_stg_cmhc_rents_rent_value.22b892a7e3"
+[0m17:01:46.504383 [debug] [Thread-1 (]: Using duckdb connection "test.ottawa_housing.not_null_stg_cmhc_rents_rent_value.22b892a7e3"
+[0m17:01:46.504974 [debug] [Thread-1 (]: On test.ottawa_housing.not_null_stg_cmhc_rents_rent_value.22b892a7e3: BEGIN
+[0m17:01:46.505420 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m17:01:46.506294 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m17:01:46.506690 [debug] [Thread-1 (]: Using duckdb connection "test.ottawa_housing.not_null_stg_cmhc_rents_rent_value.22b892a7e3"
+[0m17:01:46.507087 [debug] [Thread-1 (]: On test.ottawa_housing.not_null_stg_cmhc_rents_rent_value.22b892a7e3: /* {"app": "dbt", "dbt_version": "1.12.6", "profile_name": "ottawa_housing", "target_name": "dev", "node_id": "test.ottawa_housing.not_null_stg_cmhc_rents_rent_value.22b892a7e3"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select rent_value
+from "ottawa_housing"."main"."stg_cmhc_rents"
+where rent_value is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m17:01:46.509460 [debug] [Thread-1 (]: SQL status: OK in 0.002 seconds
+[0m17:01:46.510873 [debug] [Thread-1 (]: On test.ottawa_housing.not_null_stg_cmhc_rents_rent_value.22b892a7e3: ROLLBACK
+[0m17:01:46.511528 [debug] [Thread-1 (]: On test.ottawa_housing.not_null_stg_cmhc_rents_rent_value.22b892a7e3: Close
+[0m17:01:46.512175 [info ] [Thread-1 (]: 7 of 25 PASS not_null_stg_cmhc_rents_rent_value ................................ [[32mPASS[0m in 0.02s]
+[0m17:01:46.513363 [debug] [Thread-1 (]: Finished running node test.ottawa_housing.not_null_stg_cmhc_rents_rent_value.22b892a7e3
+[0m17:01:46.514188 [debug] [Thread-1 (]: Began running node test.ottawa_housing.accepted_values_stg_cpi_source__bank_of_canada.97b576f913
+[0m17:01:46.514873 [info ] [Thread-1 (]: 8 of 25 START test accepted_values_stg_cpi_source__bank_of_canada .............. [RUN]
+[0m17:01:46.515933 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.ottawa_housing.not_null_stg_cmhc_rents_rent_value.22b892a7e3, now test.ottawa_housing.accepted_values_stg_cpi_source__bank_of_canada.97b576f913)
+[0m17:01:46.516519 [debug] [Thread-1 (]: Began compiling node test.ottawa_housing.accepted_values_stg_cpi_source__bank_of_canada.97b576f913
+[0m17:01:46.522191 [debug] [Thread-1 (]: Writing injected SQL for node "test.ottawa_housing.accepted_values_stg_cpi_source__bank_of_canada.97b576f913"
+[0m17:01:46.523943 [debug] [Thread-1 (]: Began executing node test.ottawa_housing.accepted_values_stg_cpi_source__bank_of_canada.97b576f913
+[0m17:01:46.526126 [debug] [Thread-1 (]: Writing runtime sql for node "test.ottawa_housing.accepted_values_stg_cpi_source__bank_of_canada.97b576f913"
+[0m17:01:46.528010 [debug] [Thread-1 (]: Using duckdb connection "test.ottawa_housing.accepted_values_stg_cpi_source__bank_of_canada.97b576f913"
+[0m17:01:46.528539 [debug] [Thread-1 (]: On test.ottawa_housing.accepted_values_stg_cpi_source__bank_of_canada.97b576f913: BEGIN
+[0m17:01:46.528928 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m17:01:46.529727 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m17:01:46.530131 [debug] [Thread-1 (]: Using duckdb connection "test.ottawa_housing.accepted_values_stg_cpi_source__bank_of_canada.97b576f913"
+[0m17:01:46.531437 [debug] [Thread-1 (]: On test.ottawa_housing.accepted_values_stg_cpi_source__bank_of_canada.97b576f913: /* {"app": "dbt", "dbt_version": "1.12.6", "profile_name": "ottawa_housing", "target_name": "dev", "node_id": "test.ottawa_housing.accepted_values_stg_cpi_source__bank_of_canada.97b576f913"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+with all_values as (
+
+    select
+        source as value_field,
+        count(*) as n_records
+
+    from "ottawa_housing"."main"."stg_cpi"
+    group by source
+
+)
+
+select *
+from all_values
+where value_field not in (
+    'bank_of_canada'
+)
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m17:01:46.535381 [debug] [Thread-1 (]: SQL status: OK in 0.003 seconds
+[0m17:01:46.538067 [debug] [Thread-1 (]: On test.ottawa_housing.accepted_values_stg_cpi_source__bank_of_canada.97b576f913: ROLLBACK
+[0m17:01:46.539538 [debug] [Thread-1 (]: On test.ottawa_housing.accepted_values_stg_cpi_source__bank_of_canada.97b576f913: Close
+[0m17:01:46.540460 [info ] [Thread-1 (]: 8 of 25 PASS accepted_values_stg_cpi_source__bank_of_canada .................... [[32mPASS[0m in 0.02s]
+[0m17:01:46.541278 [debug] [Thread-1 (]: Finished running node test.ottawa_housing.accepted_values_stg_cpi_source__bank_of_canada.97b576f913
+[0m17:01:46.541678 [debug] [Thread-1 (]: Began running node test.ottawa_housing.not_null_stg_cpi_cpi_value.3ca76e1ad5
+[0m17:01:46.542155 [info ] [Thread-1 (]: 9 of 25 START test not_null_stg_cpi_cpi_value .................................. [RUN]
+[0m17:01:46.542838 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.ottawa_housing.accepted_values_stg_cpi_source__bank_of_canada.97b576f913, now test.ottawa_housing.not_null_stg_cpi_cpi_value.3ca76e1ad5)
+[0m17:01:46.543299 [debug] [Thread-1 (]: Began compiling node test.ottawa_housing.not_null_stg_cpi_cpi_value.3ca76e1ad5
+[0m17:01:46.550500 [debug] [Thread-1 (]: Writing injected SQL for node "test.ottawa_housing.not_null_stg_cpi_cpi_value.3ca76e1ad5"
+[0m17:01:46.552527 [debug] [Thread-1 (]: Began executing node test.ottawa_housing.not_null_stg_cpi_cpi_value.3ca76e1ad5
+[0m17:01:46.554935 [debug] [Thread-1 (]: Writing runtime sql for node "test.ottawa_housing.not_null_stg_cpi_cpi_value.3ca76e1ad5"
+[0m17:01:46.556922 [debug] [Thread-1 (]: Using duckdb connection "test.ottawa_housing.not_null_stg_cpi_cpi_value.3ca76e1ad5"
+[0m17:01:46.557426 [debug] [Thread-1 (]: On test.ottawa_housing.not_null_stg_cpi_cpi_value.3ca76e1ad5: BEGIN
+[0m17:01:46.557903 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m17:01:46.558673 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m17:01:46.559014 [debug] [Thread-1 (]: Using duckdb connection "test.ottawa_housing.not_null_stg_cpi_cpi_value.3ca76e1ad5"
+[0m17:01:46.559593 [debug] [Thread-1 (]: On test.ottawa_housing.not_null_stg_cpi_cpi_value.3ca76e1ad5: /* {"app": "dbt", "dbt_version": "1.12.6", "profile_name": "ottawa_housing", "target_name": "dev", "node_id": "test.ottawa_housing.not_null_stg_cpi_cpi_value.3ca76e1ad5"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select cpi_value
+from "ottawa_housing"."main"."stg_cpi"
+where cpi_value is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m17:01:46.561173 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m17:01:46.562869 [debug] [Thread-1 (]: On test.ottawa_housing.not_null_stg_cpi_cpi_value.3ca76e1ad5: ROLLBACK
+[0m17:01:46.564098 [debug] [Thread-1 (]: On test.ottawa_housing.not_null_stg_cpi_cpi_value.3ca76e1ad5: Close
+[0m17:01:46.565292 [info ] [Thread-1 (]: 9 of 25 PASS not_null_stg_cpi_cpi_value ........................................ [[32mPASS[0m in 0.02s]
+[0m17:01:46.566903 [debug] [Thread-1 (]: Finished running node test.ottawa_housing.not_null_stg_cpi_cpi_value.3ca76e1ad5
+[0m17:01:46.567542 [debug] [Thread-1 (]: Began running node test.ottawa_housing.not_null_stg_cpi_reference_date.16c44cdfcc
+[0m17:01:46.568184 [info ] [Thread-1 (]: 10 of 25 START test not_null_stg_cpi_reference_date ............................ [RUN]
+[0m17:01:46.569158 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.ottawa_housing.not_null_stg_cpi_cpi_value.3ca76e1ad5, now test.ottawa_housing.not_null_stg_cpi_reference_date.16c44cdfcc)
+[0m17:01:46.569669 [debug] [Thread-1 (]: Began compiling node test.ottawa_housing.not_null_stg_cpi_reference_date.16c44cdfcc
+[0m17:01:46.579461 [debug] [Thread-1 (]: Writing injected SQL for node "test.ottawa_housing.not_null_stg_cpi_reference_date.16c44cdfcc"
+[0m17:01:46.583686 [debug] [Thread-1 (]: Began executing node test.ottawa_housing.not_null_stg_cpi_reference_date.16c44cdfcc
+[0m17:01:46.586348 [debug] [Thread-1 (]: Writing runtime sql for node "test.ottawa_housing.not_null_stg_cpi_reference_date.16c44cdfcc"
+[0m17:01:46.589657 [debug] [Thread-1 (]: Using duckdb connection "test.ottawa_housing.not_null_stg_cpi_reference_date.16c44cdfcc"
+[0m17:01:46.590290 [debug] [Thread-1 (]: On test.ottawa_housing.not_null_stg_cpi_reference_date.16c44cdfcc: BEGIN
+[0m17:01:46.590724 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m17:01:46.591745 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m17:01:46.592661 [debug] [Thread-1 (]: Using duckdb connection "test.ottawa_housing.not_null_stg_cpi_reference_date.16c44cdfcc"
+[0m17:01:46.593259 [debug] [Thread-1 (]: On test.ottawa_housing.not_null_stg_cpi_reference_date.16c44cdfcc: /* {"app": "dbt", "dbt_version": "1.12.6", "profile_name": "ottawa_housing", "target_name": "dev", "node_id": "test.ottawa_housing.not_null_stg_cpi_reference_date.16c44cdfcc"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select reference_date
+from "ottawa_housing"."main"."stg_cpi"
+where reference_date is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m17:01:46.595104 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m17:01:46.597848 [debug] [Thread-1 (]: On test.ottawa_housing.not_null_stg_cpi_reference_date.16c44cdfcc: ROLLBACK
+[0m17:01:46.599317 [debug] [Thread-1 (]: On test.ottawa_housing.not_null_stg_cpi_reference_date.16c44cdfcc: Close
+[0m17:01:46.600179 [info ] [Thread-1 (]: 10 of 25 PASS not_null_stg_cpi_reference_date .................................. [[32mPASS[0m in 0.03s]
+[0m17:01:46.601474 [debug] [Thread-1 (]: Finished running node test.ottawa_housing.not_null_stg_cpi_reference_date.16c44cdfcc
+[0m17:01:46.602144 [debug] [Thread-1 (]: Began running node test.ottawa_housing.unique_stg_cpi_reference_date.3a22fbb4c5
+[0m17:01:46.602868 [info ] [Thread-1 (]: 11 of 25 START test unique_stg_cpi_reference_date .............................. [RUN]
+[0m17:01:46.603746 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.ottawa_housing.not_null_stg_cpi_reference_date.16c44cdfcc, now test.ottawa_housing.unique_stg_cpi_reference_date.3a22fbb4c5)
+[0m17:01:46.604128 [debug] [Thread-1 (]: Began compiling node test.ottawa_housing.unique_stg_cpi_reference_date.3a22fbb4c5
+[0m17:01:46.617422 [debug] [Thread-1 (]: Writing injected SQL for node "test.ottawa_housing.unique_stg_cpi_reference_date.3a22fbb4c5"
+[0m17:01:46.620233 [debug] [Thread-1 (]: Began executing node test.ottawa_housing.unique_stg_cpi_reference_date.3a22fbb4c5
+[0m17:01:46.622821 [debug] [Thread-1 (]: Writing runtime sql for node "test.ottawa_housing.unique_stg_cpi_reference_date.3a22fbb4c5"
+[0m17:01:46.624651 [debug] [Thread-1 (]: Using duckdb connection "test.ottawa_housing.unique_stg_cpi_reference_date.3a22fbb4c5"
+[0m17:01:46.625237 [debug] [Thread-1 (]: On test.ottawa_housing.unique_stg_cpi_reference_date.3a22fbb4c5: BEGIN
+[0m17:01:46.625654 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m17:01:46.626620 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m17:01:46.627198 [debug] [Thread-1 (]: Using duckdb connection "test.ottawa_housing.unique_stg_cpi_reference_date.3a22fbb4c5"
+[0m17:01:46.627741 [debug] [Thread-1 (]: On test.ottawa_housing.unique_stg_cpi_reference_date.3a22fbb4c5: /* {"app": "dbt", "dbt_version": "1.12.6", "profile_name": "ottawa_housing", "target_name": "dev", "node_id": "test.ottawa_housing.unique_stg_cpi_reference_date.3a22fbb4c5"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+select
+    reference_date as unique_field,
+    count(*) as n_records
+
+from "ottawa_housing"."main"."stg_cpi"
+where reference_date is not null
+group by reference_date
+having count(*) > 1
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m17:01:46.633125 [debug] [Thread-1 (]: SQL status: OK in 0.005 seconds
+[0m17:01:46.635627 [debug] [Thread-1 (]: On test.ottawa_housing.unique_stg_cpi_reference_date.3a22fbb4c5: ROLLBACK
+[0m17:01:46.636791 [debug] [Thread-1 (]: On test.ottawa_housing.unique_stg_cpi_reference_date.3a22fbb4c5: Close
+[0m17:01:46.637764 [info ] [Thread-1 (]: 11 of 25 PASS unique_stg_cpi_reference_date .................................... [[32mPASS[0m in 0.03s]
+[0m17:01:46.638955 [debug] [Thread-1 (]: Finished running node test.ottawa_housing.unique_stg_cpi_reference_date.3a22fbb4c5
+[0m17:01:46.640252 [debug] [Thread-1 (]: Began running node test.ottawa_housing.accepted_values_stg_income_source__statcan.857452f3b1
+[0m17:01:46.640933 [info ] [Thread-1 (]: 12 of 25 START test accepted_values_stg_income_source__statcan ................. [RUN]
+[0m17:01:46.641738 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.ottawa_housing.unique_stg_cpi_reference_date.3a22fbb4c5, now test.ottawa_housing.accepted_values_stg_income_source__statcan.857452f3b1)
+[0m17:01:46.642141 [debug] [Thread-1 (]: Began compiling node test.ottawa_housing.accepted_values_stg_income_source__statcan.857452f3b1
+[0m17:01:46.650507 [debug] [Thread-1 (]: Writing injected SQL for node "test.ottawa_housing.accepted_values_stg_income_source__statcan.857452f3b1"
+[0m17:01:46.652131 [debug] [Thread-1 (]: Began executing node test.ottawa_housing.accepted_values_stg_income_source__statcan.857452f3b1
+[0m17:01:46.654994 [debug] [Thread-1 (]: Writing runtime sql for node "test.ottawa_housing.accepted_values_stg_income_source__statcan.857452f3b1"
+[0m17:01:46.657223 [debug] [Thread-1 (]: Using duckdb connection "test.ottawa_housing.accepted_values_stg_income_source__statcan.857452f3b1"
+[0m17:01:46.657747 [debug] [Thread-1 (]: On test.ottawa_housing.accepted_values_stg_income_source__statcan.857452f3b1: BEGIN
+[0m17:01:46.658023 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m17:01:46.658769 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m17:01:46.659160 [debug] [Thread-1 (]: Using duckdb connection "test.ottawa_housing.accepted_values_stg_income_source__statcan.857452f3b1"
+[0m17:01:46.659551 [debug] [Thread-1 (]: On test.ottawa_housing.accepted_values_stg_income_source__statcan.857452f3b1: /* {"app": "dbt", "dbt_version": "1.12.6", "profile_name": "ottawa_housing", "target_name": "dev", "node_id": "test.ottawa_housing.accepted_values_stg_income_source__statcan.857452f3b1"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+with all_values as (
+
+    select
+        source as value_field,
+        count(*) as n_records
+
+    from "ottawa_housing"."main"."stg_income"
+    group by source
+
+)
+
+select *
+from all_values
+where value_field not in (
+    'statcan'
+)
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m17:01:46.661512 [debug] [Thread-1 (]: SQL status: OK in 0.002 seconds
+[0m17:01:46.664625 [debug] [Thread-1 (]: On test.ottawa_housing.accepted_values_stg_income_source__statcan.857452f3b1: ROLLBACK
+[0m17:01:46.666138 [debug] [Thread-1 (]: On test.ottawa_housing.accepted_values_stg_income_source__statcan.857452f3b1: Close
+[0m17:01:46.667261 [info ] [Thread-1 (]: 12 of 25 PASS accepted_values_stg_income_source__statcan ....................... [[32mPASS[0m in 0.03s]
+[0m17:01:46.668562 [debug] [Thread-1 (]: Finished running node test.ottawa_housing.accepted_values_stg_income_source__statcan.857452f3b1
+[0m17:01:46.669112 [debug] [Thread-1 (]: Began running node test.ottawa_housing.assert_positive_values
+[0m17:01:46.669735 [info ] [Thread-1 (]: 13 of 25 START test assert_positive_values ..................................... [RUN]
+[0m17:01:46.670781 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.ottawa_housing.accepted_values_stg_income_source__statcan.857452f3b1, now test.ottawa_housing.assert_positive_values)
+[0m17:01:46.671459 [debug] [Thread-1 (]: Began compiling node test.ottawa_housing.assert_positive_values
+[0m17:01:46.674188 [debug] [Thread-1 (]: Writing injected SQL for node "test.ottawa_housing.assert_positive_values"
+[0m17:01:46.676195 [debug] [Thread-1 (]: Began executing node test.ottawa_housing.assert_positive_values
+[0m17:01:46.678358 [debug] [Thread-1 (]: Writing runtime sql for node "test.ottawa_housing.assert_positive_values"
+[0m17:01:46.680580 [debug] [Thread-1 (]: Using duckdb connection "test.ottawa_housing.assert_positive_values"
+[0m17:01:46.681605 [debug] [Thread-1 (]: On test.ottawa_housing.assert_positive_values: BEGIN
+[0m17:01:46.682302 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m17:01:46.683589 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m17:01:46.684442 [debug] [Thread-1 (]: Using duckdb connection "test.ottawa_housing.assert_positive_values"
+[0m17:01:46.685087 [debug] [Thread-1 (]: On test.ottawa_housing.assert_positive_values: /* {"app": "dbt", "dbt_version": "1.12.6", "profile_name": "ottawa_housing", "target_name": "dev", "node_id": "test.ottawa_housing.assert_positive_values"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  select
+    'cpi' as metric,
+    reference_date as metric_date,
+    cpi_value as metric_value
+from "ottawa_housing"."main"."stg_cpi"
+where cpi_value <= 0
+
+union all
+
+select 
+    'rent' as metric,
+    make_date(reference_year, 1, 1) as metric_date,
+    rent_value as metric_value
+from "ottawa_housing"."main"."stg_cmhc_rents"
+where rent_value <= 0
+
+union all
+
+select 
+    'income' as metric,
+    make_date(reference_year, 1, 1) as metric_date,
+    income_value as metric_value
+from "ottawa_housing"."main"."stg_income"
+where income_value <= 0
+  
+  
+      
+    ) dbt_internal_test
+[0m17:01:46.689218 [debug] [Thread-1 (]: SQL status: OK in 0.003 seconds
+[0m17:01:46.691246 [debug] [Thread-1 (]: On test.ottawa_housing.assert_positive_values: ROLLBACK
+[0m17:01:46.692112 [debug] [Thread-1 (]: On test.ottawa_housing.assert_positive_values: Close
+[0m17:01:46.692734 [info ] [Thread-1 (]: 13 of 25 PASS assert_positive_values ........................................... [[32mPASS[0m in 0.02s]
+[0m17:01:46.693859 [debug] [Thread-1 (]: Finished running node test.ottawa_housing.assert_positive_values
+[0m17:01:46.694264 [debug] [Thread-1 (]: Began running node test.ottawa_housing.not_null_stg_income_income_value.d5376bf614
+[0m17:01:46.694818 [info ] [Thread-1 (]: 14 of 25 START test not_null_stg_income_income_value ........................... [RUN]
+[0m17:01:46.695796 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.ottawa_housing.assert_positive_values, now test.ottawa_housing.not_null_stg_income_income_value.d5376bf614)
+[0m17:01:46.696115 [debug] [Thread-1 (]: Began compiling node test.ottawa_housing.not_null_stg_income_income_value.d5376bf614
+[0m17:01:46.704813 [debug] [Thread-1 (]: Writing injected SQL for node "test.ottawa_housing.not_null_stg_income_income_value.d5376bf614"
+[0m17:01:46.706383 [debug] [Thread-1 (]: Began executing node test.ottawa_housing.not_null_stg_income_income_value.d5376bf614
+[0m17:01:46.708858 [debug] [Thread-1 (]: Writing runtime sql for node "test.ottawa_housing.not_null_stg_income_income_value.d5376bf614"
+[0m17:01:46.710676 [debug] [Thread-1 (]: Using duckdb connection "test.ottawa_housing.not_null_stg_income_income_value.d5376bf614"
+[0m17:01:46.711252 [debug] [Thread-1 (]: On test.ottawa_housing.not_null_stg_income_income_value.d5376bf614: BEGIN
+[0m17:01:46.711642 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m17:01:46.712593 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m17:01:46.712929 [debug] [Thread-1 (]: Using duckdb connection "test.ottawa_housing.not_null_stg_income_income_value.d5376bf614"
+[0m17:01:46.713170 [debug] [Thread-1 (]: On test.ottawa_housing.not_null_stg_income_income_value.d5376bf614: /* {"app": "dbt", "dbt_version": "1.12.6", "profile_name": "ottawa_housing", "target_name": "dev", "node_id": "test.ottawa_housing.not_null_stg_income_income_value.d5376bf614"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select income_value
+from "ottawa_housing"."main"."stg_income"
+where income_value is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m17:01:46.714756 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m17:01:46.716534 [debug] [Thread-1 (]: On test.ottawa_housing.not_null_stg_income_income_value.d5376bf614: ROLLBACK
+[0m17:01:46.717319 [debug] [Thread-1 (]: On test.ottawa_housing.not_null_stg_income_income_value.d5376bf614: Close
+[0m17:01:46.717990 [info ] [Thread-1 (]: 14 of 25 PASS not_null_stg_income_income_value ................................. [[32mPASS[0m in 0.02s]
+[0m17:01:46.718924 [debug] [Thread-1 (]: Finished running node test.ottawa_housing.not_null_stg_income_income_value.d5376bf614
+[0m17:01:46.719260 [debug] [Thread-1 (]: Began running node test.ottawa_housing.not_null_stg_income_reference_year.0dfb34b386
+[0m17:01:46.719637 [info ] [Thread-1 (]: 15 of 25 START test not_null_stg_income_reference_year ......................... [RUN]
+[0m17:01:46.720206 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.ottawa_housing.not_null_stg_income_income_value.d5376bf614, now test.ottawa_housing.not_null_stg_income_reference_year.0dfb34b386)
+[0m17:01:46.720467 [debug] [Thread-1 (]: Began compiling node test.ottawa_housing.not_null_stg_income_reference_year.0dfb34b386
+[0m17:01:46.728685 [debug] [Thread-1 (]: Writing injected SQL for node "test.ottawa_housing.not_null_stg_income_reference_year.0dfb34b386"
+[0m17:01:46.730469 [debug] [Thread-1 (]: Began executing node test.ottawa_housing.not_null_stg_income_reference_year.0dfb34b386
+[0m17:01:46.732964 [debug] [Thread-1 (]: Writing runtime sql for node "test.ottawa_housing.not_null_stg_income_reference_year.0dfb34b386"
+[0m17:01:46.734519 [debug] [Thread-1 (]: Using duckdb connection "test.ottawa_housing.not_null_stg_income_reference_year.0dfb34b386"
+[0m17:01:46.734917 [debug] [Thread-1 (]: On test.ottawa_housing.not_null_stg_income_reference_year.0dfb34b386: BEGIN
+[0m17:01:46.735286 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m17:01:46.736071 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m17:01:46.736511 [debug] [Thread-1 (]: Using duckdb connection "test.ottawa_housing.not_null_stg_income_reference_year.0dfb34b386"
+[0m17:01:46.736936 [debug] [Thread-1 (]: On test.ottawa_housing.not_null_stg_income_reference_year.0dfb34b386: /* {"app": "dbt", "dbt_version": "1.12.6", "profile_name": "ottawa_housing", "target_name": "dev", "node_id": "test.ottawa_housing.not_null_stg_income_reference_year.0dfb34b386"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select reference_year
+from "ottawa_housing"."main"."stg_income"
+where reference_year is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m17:01:46.739286 [debug] [Thread-1 (]: SQL status: OK in 0.002 seconds
+[0m17:01:46.741622 [debug] [Thread-1 (]: On test.ottawa_housing.not_null_stg_income_reference_year.0dfb34b386: ROLLBACK
+[0m17:01:46.743153 [debug] [Thread-1 (]: On test.ottawa_housing.not_null_stg_income_reference_year.0dfb34b386: Close
+[0m17:01:46.743976 [info ] [Thread-1 (]: 15 of 25 PASS not_null_stg_income_reference_year ............................... [[32mPASS[0m in 0.02s]
+[0m17:01:46.744994 [debug] [Thread-1 (]: Finished running node test.ottawa_housing.not_null_stg_income_reference_year.0dfb34b386
+[0m17:01:46.745600 [debug] [Thread-1 (]: Began running node model.ottawa_housing.int_annual_cpi
+[0m17:01:46.746295 [info ] [Thread-1 (]: 16 of 25 START sql table model main.int_annual_cpi ............................. [RUN]
+[0m17:01:46.747018 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.ottawa_housing.not_null_stg_income_reference_year.0dfb34b386, now model.ottawa_housing.int_annual_cpi)
+[0m17:01:46.747434 [debug] [Thread-1 (]: Began compiling node model.ottawa_housing.int_annual_cpi
+[0m17:01:46.749310 [debug] [Thread-1 (]: Writing injected SQL for node "model.ottawa_housing.int_annual_cpi"
+[0m17:01:46.750639 [debug] [Thread-1 (]: Began executing node model.ottawa_housing.int_annual_cpi
+[0m17:01:46.754778 [debug] [Thread-1 (]: Writing runtime sql for node "model.ottawa_housing.int_annual_cpi"
+[0m17:01:46.756177 [debug] [Thread-1 (]: Using duckdb connection "model.ottawa_housing.int_annual_cpi"
+[0m17:01:46.756680 [debug] [Thread-1 (]: On model.ottawa_housing.int_annual_cpi: BEGIN
+[0m17:01:46.756962 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m17:01:46.757631 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m17:01:46.757956 [debug] [Thread-1 (]: Using duckdb connection "model.ottawa_housing.int_annual_cpi"
+[0m17:01:46.758454 [debug] [Thread-1 (]: On model.ottawa_housing.int_annual_cpi: /* {"app": "dbt", "dbt_version": "1.12.6", "profile_name": "ottawa_housing", "target_name": "dev", "node_id": "model.ottawa_housing.int_annual_cpi"} */
+
+    
+
+    create  table
+      "ottawa_housing"."main"."int_annual_cpi__dbt_tmp"
+  
+    
+    as (
+      select
+    extract(year from reference_date)::integer as reference_year,
+    avg(cpi_value) as annual_average_cpi
+from "ottawa_housing"."main"."stg_cpi"
+group by
+    extract(year from reference_date)::integer
+order by
+    reference_year
+    );
+    
+  
+[0m17:01:46.767626 [debug] [Thread-1 (]: SQL status: OK in 0.009 seconds
+[0m17:01:46.768704 [debug] [Thread-1 (]: Using duckdb connection "model.ottawa_housing.int_annual_cpi"
+[0m17:01:46.769113 [debug] [Thread-1 (]: On model.ottawa_housing.int_annual_cpi: /* {"app": "dbt", "dbt_version": "1.12.6", "profile_name": "ottawa_housing", "target_name": "dev", "node_id": "model.ottawa_housing.int_annual_cpi"} */
+
+    SELECT index_name
+    FROM duckdb_indexes()
+    WHERE database_name = 'ottawa_housing'
+      AND schema_name = 'main'
+      AND table_name = 'int_annual_cpi'
+  
+[0m17:01:46.770780 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m17:01:46.775272 [debug] [Thread-1 (]: Using duckdb connection "model.ottawa_housing.int_annual_cpi"
+[0m17:01:46.775960 [debug] [Thread-1 (]: On model.ottawa_housing.int_annual_cpi: /* {"app": "dbt", "dbt_version": "1.12.6", "profile_name": "ottawa_housing", "target_name": "dev", "node_id": "model.ottawa_housing.int_annual_cpi"} */
+alter table "ottawa_housing"."main"."int_annual_cpi" rename to "int_annual_cpi__dbt_backup"
+[0m17:01:46.777275 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m17:01:46.780392 [debug] [Thread-1 (]: Using duckdb connection "model.ottawa_housing.int_annual_cpi"
+[0m17:01:46.781098 [debug] [Thread-1 (]: On model.ottawa_housing.int_annual_cpi: /* {"app": "dbt", "dbt_version": "1.12.6", "profile_name": "ottawa_housing", "target_name": "dev", "node_id": "model.ottawa_housing.int_annual_cpi"} */
+alter table "ottawa_housing"."main"."int_annual_cpi__dbt_tmp" rename to "int_annual_cpi"
+[0m17:01:46.782196 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m17:01:46.783921 [debug] [Thread-1 (]: On model.ottawa_housing.int_annual_cpi: COMMIT
+[0m17:01:46.784442 [debug] [Thread-1 (]: Using duckdb connection "model.ottawa_housing.int_annual_cpi"
+[0m17:01:46.784912 [debug] [Thread-1 (]: On model.ottawa_housing.int_annual_cpi: COMMIT
+[0m17:01:46.786877 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m17:01:46.790017 [debug] [Thread-1 (]: Using duckdb connection "model.ottawa_housing.int_annual_cpi"
+[0m17:01:46.790907 [debug] [Thread-1 (]: On model.ottawa_housing.int_annual_cpi: /* {"app": "dbt", "dbt_version": "1.12.6", "profile_name": "ottawa_housing", "target_name": "dev", "node_id": "model.ottawa_housing.int_annual_cpi"} */
+
+      drop table if exists "ottawa_housing"."main"."int_annual_cpi__dbt_backup" cascade
+    
+[0m17:01:46.793411 [debug] [Thread-1 (]: SQL status: OK in 0.002 seconds
+[0m17:01:46.796514 [debug] [Thread-1 (]: On model.ottawa_housing.int_annual_cpi: Close
+[0m17:01:46.797716 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '8c2efa11-5496-4bac-bab5-1635c605fadd', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DA43ECFB10>]}
+[0m17:01:46.798463 [info ] [Thread-1 (]: 16 of 25 OK created sql table model main.int_annual_cpi ........................ [[32mOK[0m in 0.05s]
+[0m17:01:46.799239 [debug] [Thread-1 (]: Finished running node model.ottawa_housing.int_annual_cpi
+[0m17:01:46.799975 [debug] [Thread-1 (]: Began running node test.ottawa_housing.not_null_int_annual_cpi_annual_average_cpi.f83771da7f
+[0m17:01:46.800278 [info ] [Thread-1 (]: 17 of 25 START test not_null_int_annual_cpi_annual_average_cpi ................. [RUN]
+[0m17:01:46.800850 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.ottawa_housing.int_annual_cpi, now test.ottawa_housing.not_null_int_annual_cpi_annual_average_cpi.f83771da7f)
+[0m17:01:46.801669 [debug] [Thread-1 (]: Began compiling node test.ottawa_housing.not_null_int_annual_cpi_annual_average_cpi.f83771da7f
+[0m17:01:46.809127 [debug] [Thread-1 (]: Writing injected SQL for node "test.ottawa_housing.not_null_int_annual_cpi_annual_average_cpi.f83771da7f"
+[0m17:01:46.810599 [debug] [Thread-1 (]: Began executing node test.ottawa_housing.not_null_int_annual_cpi_annual_average_cpi.f83771da7f
+[0m17:01:46.812296 [debug] [Thread-1 (]: Writing runtime sql for node "test.ottawa_housing.not_null_int_annual_cpi_annual_average_cpi.f83771da7f"
+[0m17:01:46.814545 [debug] [Thread-1 (]: Using duckdb connection "test.ottawa_housing.not_null_int_annual_cpi_annual_average_cpi.f83771da7f"
+[0m17:01:46.815071 [debug] [Thread-1 (]: On test.ottawa_housing.not_null_int_annual_cpi_annual_average_cpi.f83771da7f: BEGIN
+[0m17:01:46.815362 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m17:01:46.816617 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m17:01:46.816948 [debug] [Thread-1 (]: Using duckdb connection "test.ottawa_housing.not_null_int_annual_cpi_annual_average_cpi.f83771da7f"
+[0m17:01:46.817216 [debug] [Thread-1 (]: On test.ottawa_housing.not_null_int_annual_cpi_annual_average_cpi.f83771da7f: /* {"app": "dbt", "dbt_version": "1.12.6", "profile_name": "ottawa_housing", "target_name": "dev", "node_id": "test.ottawa_housing.not_null_int_annual_cpi_annual_average_cpi.f83771da7f"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select annual_average_cpi
+from "ottawa_housing"."main"."int_annual_cpi"
+where annual_average_cpi is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m17:01:46.818891 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m17:01:46.821574 [debug] [Thread-1 (]: On test.ottawa_housing.not_null_int_annual_cpi_annual_average_cpi.f83771da7f: ROLLBACK
+[0m17:01:46.822829 [debug] [Thread-1 (]: On test.ottawa_housing.not_null_int_annual_cpi_annual_average_cpi.f83771da7f: Close
+[0m17:01:46.823870 [info ] [Thread-1 (]: 17 of 25 PASS not_null_int_annual_cpi_annual_average_cpi ....................... [[32mPASS[0m in 0.02s]
+[0m17:01:46.824877 [debug] [Thread-1 (]: Finished running node test.ottawa_housing.not_null_int_annual_cpi_annual_average_cpi.f83771da7f
+[0m17:01:46.825991 [debug] [Thread-1 (]: Began running node test.ottawa_housing.not_null_int_annual_cpi_reference_year.6aee9f068c
+[0m17:01:46.826832 [info ] [Thread-1 (]: 18 of 25 START test not_null_int_annual_cpi_reference_year ..................... [RUN]
+[0m17:01:46.827651 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.ottawa_housing.not_null_int_annual_cpi_annual_average_cpi.f83771da7f, now test.ottawa_housing.not_null_int_annual_cpi_reference_year.6aee9f068c)
+[0m17:01:46.828155 [debug] [Thread-1 (]: Began compiling node test.ottawa_housing.not_null_int_annual_cpi_reference_year.6aee9f068c
+[0m17:01:46.836515 [debug] [Thread-1 (]: Writing injected SQL for node "test.ottawa_housing.not_null_int_annual_cpi_reference_year.6aee9f068c"
+[0m17:01:46.838921 [debug] [Thread-1 (]: Began executing node test.ottawa_housing.not_null_int_annual_cpi_reference_year.6aee9f068c
+[0m17:01:46.841288 [debug] [Thread-1 (]: Writing runtime sql for node "test.ottawa_housing.not_null_int_annual_cpi_reference_year.6aee9f068c"
+[0m17:01:46.842898 [debug] [Thread-1 (]: Using duckdb connection "test.ottawa_housing.not_null_int_annual_cpi_reference_year.6aee9f068c"
+[0m17:01:46.843490 [debug] [Thread-1 (]: On test.ottawa_housing.not_null_int_annual_cpi_reference_year.6aee9f068c: BEGIN
+[0m17:01:46.843900 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m17:01:46.844821 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m17:01:46.845238 [debug] [Thread-1 (]: Using duckdb connection "test.ottawa_housing.not_null_int_annual_cpi_reference_year.6aee9f068c"
+[0m17:01:46.845594 [debug] [Thread-1 (]: On test.ottawa_housing.not_null_int_annual_cpi_reference_year.6aee9f068c: /* {"app": "dbt", "dbt_version": "1.12.6", "profile_name": "ottawa_housing", "target_name": "dev", "node_id": "test.ottawa_housing.not_null_int_annual_cpi_reference_year.6aee9f068c"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select reference_year
+from "ottawa_housing"."main"."int_annual_cpi"
+where reference_year is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m17:01:46.847804 [debug] [Thread-1 (]: SQL status: OK in 0.002 seconds
+[0m17:01:46.849281 [debug] [Thread-1 (]: On test.ottawa_housing.not_null_int_annual_cpi_reference_year.6aee9f068c: ROLLBACK
+[0m17:01:46.849976 [debug] [Thread-1 (]: On test.ottawa_housing.not_null_int_annual_cpi_reference_year.6aee9f068c: Close
+[0m17:01:46.850515 [info ] [Thread-1 (]: 18 of 25 PASS not_null_int_annual_cpi_reference_year ........................... [[32mPASS[0m in 0.02s]
+[0m17:01:46.851201 [debug] [Thread-1 (]: Finished running node test.ottawa_housing.not_null_int_annual_cpi_reference_year.6aee9f068c
+[0m17:01:46.851509 [debug] [Thread-1 (]: Began running node test.ottawa_housing.unique_int_annual_cpi_reference_year.90258b46c0
+[0m17:01:46.852011 [info ] [Thread-1 (]: 19 of 25 START test unique_int_annual_cpi_reference_year ....................... [RUN]
+[0m17:01:46.852956 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.ottawa_housing.not_null_int_annual_cpi_reference_year.6aee9f068c, now test.ottawa_housing.unique_int_annual_cpi_reference_year.90258b46c0)
+[0m17:01:46.853599 [debug] [Thread-1 (]: Began compiling node test.ottawa_housing.unique_int_annual_cpi_reference_year.90258b46c0
+[0m17:01:46.860758 [debug] [Thread-1 (]: Writing injected SQL for node "test.ottawa_housing.unique_int_annual_cpi_reference_year.90258b46c0"
+[0m17:01:46.862163 [debug] [Thread-1 (]: Began executing node test.ottawa_housing.unique_int_annual_cpi_reference_year.90258b46c0
+[0m17:01:46.863949 [debug] [Thread-1 (]: Writing runtime sql for node "test.ottawa_housing.unique_int_annual_cpi_reference_year.90258b46c0"
+[0m17:01:46.865801 [debug] [Thread-1 (]: Using duckdb connection "test.ottawa_housing.unique_int_annual_cpi_reference_year.90258b46c0"
+[0m17:01:46.866286 [debug] [Thread-1 (]: On test.ottawa_housing.unique_int_annual_cpi_reference_year.90258b46c0: BEGIN
+[0m17:01:46.867110 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m17:01:46.868420 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m17:01:46.868714 [debug] [Thread-1 (]: Using duckdb connection "test.ottawa_housing.unique_int_annual_cpi_reference_year.90258b46c0"
+[0m17:01:46.868972 [debug] [Thread-1 (]: On test.ottawa_housing.unique_int_annual_cpi_reference_year.90258b46c0: /* {"app": "dbt", "dbt_version": "1.12.6", "profile_name": "ottawa_housing", "target_name": "dev", "node_id": "test.ottawa_housing.unique_int_annual_cpi_reference_year.90258b46c0"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+select
+    reference_year as unique_field,
+    count(*) as n_records
+
+from "ottawa_housing"."main"."int_annual_cpi"
+where reference_year is not null
+group by reference_year
+having count(*) > 1
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m17:01:46.871449 [debug] [Thread-1 (]: SQL status: OK in 0.002 seconds
+[0m17:01:46.873035 [debug] [Thread-1 (]: On test.ottawa_housing.unique_int_annual_cpi_reference_year.90258b46c0: ROLLBACK
+[0m17:01:46.873802 [debug] [Thread-1 (]: On test.ottawa_housing.unique_int_annual_cpi_reference_year.90258b46c0: Close
+[0m17:01:46.874471 [info ] [Thread-1 (]: 19 of 25 PASS unique_int_annual_cpi_reference_year ............................. [[32mPASS[0m in 0.02s]
+[0m17:01:46.875758 [debug] [Thread-1 (]: Finished running node test.ottawa_housing.unique_int_annual_cpi_reference_year.90258b46c0
+[0m17:01:46.876551 [debug] [Thread-1 (]: Began running node model.ottawa_housing.mart_housing_affordability
+[0m17:01:46.877172 [info ] [Thread-1 (]: 20 of 25 START sql table model main.mart_housing_affordability ................. [RUN]
+[0m17:01:46.877922 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.ottawa_housing.unique_int_annual_cpi_reference_year.90258b46c0, now model.ottawa_housing.mart_housing_affordability)
+[0m17:01:46.878328 [debug] [Thread-1 (]: Began compiling node model.ottawa_housing.mart_housing_affordability
+[0m17:01:46.881065 [debug] [Thread-1 (]: Writing injected SQL for node "model.ottawa_housing.mart_housing_affordability"
+[0m17:01:46.882863 [debug] [Thread-1 (]: Began executing node model.ottawa_housing.mart_housing_affordability
+[0m17:01:46.887256 [debug] [Thread-1 (]: Writing runtime sql for node "model.ottawa_housing.mart_housing_affordability"
+[0m17:01:46.889268 [debug] [Thread-1 (]: Using duckdb connection "model.ottawa_housing.mart_housing_affordability"
+[0m17:01:46.889974 [debug] [Thread-1 (]: On model.ottawa_housing.mart_housing_affordability: BEGIN
+[0m17:01:46.890558 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m17:01:46.891743 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m17:01:46.892391 [debug] [Thread-1 (]: Using duckdb connection "model.ottawa_housing.mart_housing_affordability"
+[0m17:01:46.893010 [debug] [Thread-1 (]: On model.ottawa_housing.mart_housing_affordability: /* {"app": "dbt", "dbt_version": "1.12.6", "profile_name": "ottawa_housing", "target_name": "dev", "node_id": "model.ottawa_housing.mart_housing_affordability"} */
+
+    
+
+    create  table
+      "ottawa_housing"."main"."mart_housing_affordability__dbt_tmp"
+  
+    
+    as (
+      with rents as (
+
+    select
+        reference_year,
+        geography,
+        structure_type,
+        unit_type,
+        rent_value,
+        lag(rent_value) over (
+            partition by geography, structure_type, unit_type
+            order by reference_year
+        ) as previous_rent
+    from "ottawa_housing"."main"."stg_cmhc_rents"
+
+),
+
+cpi as (
+
+    select
+        reference_year,
+        annual_average_cpi,
+        lag(annual_average_cpi) over (
+            order by reference_year
+        ) as previous_cpi
+    from "ottawa_housing"."main"."int_annual_cpi"
+
+),
+
+income as (
+
+    select
+        reference_year,
+        geography,
+        income_value
+    from "ottawa_housing"."main"."stg_income"
+
+)
+
+select
+    rents.reference_year,
+    rents.geography,
+    rents.structure_type,
+    rents.unit_type,
+    rents.rent_value,
+    cpi.annual_average_cpi,
+    income.geography as income_geography,
+    income.income_value as annual_median_after_tax_income,
+    rents.rent_value * 12 as annual_rent,
+
+    case
+        when rents.previous_rent is not null
+        then 100.0
+            * (rents.rent_value - rents.previous_rent)
+            / rents.previous_rent
+    end as rent_growth_percent,
+
+    case
+        when cpi.previous_cpi is not null
+        then 100.0
+            * (cpi.annual_average_cpi - cpi.previous_cpi)
+            / cpi.previous_cpi
+    end as cpi_growth_percent,
+
+    rents.rent_value
+        / nullif(cpi.annual_average_cpi, 0)
+        * 100 as rent_in_2002_cpi_dollars,
+
+    rents.rent_value * 12
+        / nullif(income.income_value, 0)
+        * 100 as rent_burden_percent
+
+from rents
+inner join cpi
+    on rents.reference_year = cpi.reference_year
+inner join income
+    on rents.reference_year = income.reference_year
+    );
+    
+  
+[0m17:01:46.922288 [debug] [Thread-1 (]: SQL status: OK in 0.028 seconds
+[0m17:01:46.923779 [debug] [Thread-1 (]: Using duckdb connection "model.ottawa_housing.mart_housing_affordability"
+[0m17:01:46.924108 [debug] [Thread-1 (]: On model.ottawa_housing.mart_housing_affordability: /* {"app": "dbt", "dbt_version": "1.12.6", "profile_name": "ottawa_housing", "target_name": "dev", "node_id": "model.ottawa_housing.mart_housing_affordability"} */
+
+    SELECT index_name
+    FROM duckdb_indexes()
+    WHERE database_name = 'ottawa_housing'
+      AND schema_name = 'main'
+      AND table_name = 'mart_housing_affordability'
+  
+[0m17:01:46.925745 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m17:01:46.927916 [debug] [Thread-1 (]: Using duckdb connection "model.ottawa_housing.mart_housing_affordability"
+[0m17:01:46.928238 [debug] [Thread-1 (]: On model.ottawa_housing.mart_housing_affordability: /* {"app": "dbt", "dbt_version": "1.12.6", "profile_name": "ottawa_housing", "target_name": "dev", "node_id": "model.ottawa_housing.mart_housing_affordability"} */
+alter table "ottawa_housing"."main"."mart_housing_affordability" rename to "mart_housing_affordability__dbt_backup"
+[0m17:01:46.929327 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m17:01:46.931707 [debug] [Thread-1 (]: Using duckdb connection "model.ottawa_housing.mart_housing_affordability"
+[0m17:01:46.932070 [debug] [Thread-1 (]: On model.ottawa_housing.mart_housing_affordability: /* {"app": "dbt", "dbt_version": "1.12.6", "profile_name": "ottawa_housing", "target_name": "dev", "node_id": "model.ottawa_housing.mart_housing_affordability"} */
+alter table "ottawa_housing"."main"."mart_housing_affordability__dbt_tmp" rename to "mart_housing_affordability"
+[0m17:01:46.932928 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m17:01:46.934899 [debug] [Thread-1 (]: On model.ottawa_housing.mart_housing_affordability: COMMIT
+[0m17:01:46.935286 [debug] [Thread-1 (]: Using duckdb connection "model.ottawa_housing.mart_housing_affordability"
+[0m17:01:46.935816 [debug] [Thread-1 (]: On model.ottawa_housing.mart_housing_affordability: COMMIT
+[0m17:01:46.938533 [debug] [Thread-1 (]: SQL status: OK in 0.002 seconds
+[0m17:01:46.940063 [debug] [Thread-1 (]: Using duckdb connection "model.ottawa_housing.mart_housing_affordability"
+[0m17:01:46.940375 [debug] [Thread-1 (]: On model.ottawa_housing.mart_housing_affordability: /* {"app": "dbt", "dbt_version": "1.12.6", "profile_name": "ottawa_housing", "target_name": "dev", "node_id": "model.ottawa_housing.mart_housing_affordability"} */
+
+      drop table if exists "ottawa_housing"."main"."mart_housing_affordability__dbt_backup" cascade
+    
+[0m17:01:46.942035 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m17:01:46.943609 [debug] [Thread-1 (]: On model.ottawa_housing.mart_housing_affordability: Close
+[0m17:01:46.944194 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '8c2efa11-5496-4bac-bab5-1635c605fadd', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DA43E3F5D0>]}
+[0m17:01:46.944857 [info ] [Thread-1 (]: 20 of 25 OK created sql table model main.mart_housing_affordability ............ [[32mOK[0m in 0.07s]
+[0m17:01:46.945738 [debug] [Thread-1 (]: Finished running node model.ottawa_housing.mart_housing_affordability
+[0m17:01:46.946838 [debug] [Thread-1 (]: Began running node test.ottawa_housing.assert_mart_grain_unique
+[0m17:01:46.947301 [info ] [Thread-1 (]: 21 of 25 START test assert_mart_grain_unique ................................... [RUN]
+[0m17:01:46.948220 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.ottawa_housing.mart_housing_affordability, now test.ottawa_housing.assert_mart_grain_unique)
+[0m17:01:46.948614 [debug] [Thread-1 (]: Began compiling node test.ottawa_housing.assert_mart_grain_unique
+[0m17:01:46.950546 [debug] [Thread-1 (]: Writing injected SQL for node "test.ottawa_housing.assert_mart_grain_unique"
+[0m17:01:46.952023 [debug] [Thread-1 (]: Began executing node test.ottawa_housing.assert_mart_grain_unique
+[0m17:01:46.954055 [debug] [Thread-1 (]: Writing runtime sql for node "test.ottawa_housing.assert_mart_grain_unique"
+[0m17:01:46.955999 [debug] [Thread-1 (]: Using duckdb connection "test.ottawa_housing.assert_mart_grain_unique"
+[0m17:01:46.956372 [debug] [Thread-1 (]: On test.ottawa_housing.assert_mart_grain_unique: BEGIN
+[0m17:01:46.956621 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m17:01:46.957634 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m17:01:46.958173 [debug] [Thread-1 (]: Using duckdb connection "test.ottawa_housing.assert_mart_grain_unique"
+[0m17:01:46.958662 [debug] [Thread-1 (]: On test.ottawa_housing.assert_mart_grain_unique: /* {"app": "dbt", "dbt_version": "1.12.6", "profile_name": "ottawa_housing", "target_name": "dev", "node_id": "test.ottawa_housing.assert_mart_grain_unique"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  select 
+    reference_year,
+    geography,
+    structure_type,
+    unit_type,
+    count(*) as row_count
+from "ottawa_housing"."main"."mart_housing_affordability"            
+group by 
+    reference_year,
+    geography,
+    structure_type,
+    unit_type
+having count(*) > 1
+  
+  
+      
+    ) dbt_internal_test
+[0m17:01:46.963400 [debug] [Thread-1 (]: SQL status: OK in 0.004 seconds
+[0m17:01:46.965261 [debug] [Thread-1 (]: On test.ottawa_housing.assert_mart_grain_unique: ROLLBACK
+[0m17:01:46.966133 [debug] [Thread-1 (]: On test.ottawa_housing.assert_mart_grain_unique: Close
+[0m17:01:46.966836 [info ] [Thread-1 (]: 21 of 25 PASS assert_mart_grain_unique ......................................... [[32mPASS[0m in 0.02s]
+[0m17:01:46.968107 [debug] [Thread-1 (]: Finished running node test.ottawa_housing.assert_mart_grain_unique
+[0m17:01:46.969017 [debug] [Thread-1 (]: Began running node test.ottawa_housing.not_null_mart_housing_affordability_annual_median_after_tax_income.8a2a25b47a
+[0m17:01:46.970166 [info ] [Thread-1 (]: 22 of 25 START test not_null_mart_housing_affordability_annual_median_after_tax_income  [RUN]
+[0m17:01:46.971263 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.ottawa_housing.assert_mart_grain_unique, now test.ottawa_housing.not_null_mart_housing_affordability_annual_median_after_tax_income.8a2a25b47a)
+[0m17:01:46.971870 [debug] [Thread-1 (]: Began compiling node test.ottawa_housing.not_null_mart_housing_affordability_annual_median_after_tax_income.8a2a25b47a
+[0m17:01:46.979920 [debug] [Thread-1 (]: Writing injected SQL for node "test.ottawa_housing.not_null_mart_housing_affordability_annual_median_after_tax_income.8a2a25b47a"
+[0m17:01:46.981854 [debug] [Thread-1 (]: Began executing node test.ottawa_housing.not_null_mart_housing_affordability_annual_median_after_tax_income.8a2a25b47a
+[0m17:01:46.984549 [debug] [Thread-1 (]: Writing runtime sql for node "test.ottawa_housing.not_null_mart_housing_affordability_annual_median_after_tax_income.8a2a25b47a"
+[0m17:01:46.987386 [debug] [Thread-1 (]: Using duckdb connection "test.ottawa_housing.not_null_mart_housing_affordability_annual_median_after_tax_income.8a2a25b47a"
+[0m17:01:46.988064 [debug] [Thread-1 (]: On test.ottawa_housing.not_null_mart_housing_affordability_annual_median_after_tax_income.8a2a25b47a: BEGIN
+[0m17:01:46.988770 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m17:01:46.989867 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m17:01:46.990373 [debug] [Thread-1 (]: Using duckdb connection "test.ottawa_housing.not_null_mart_housing_affordability_annual_median_after_tax_income.8a2a25b47a"
+[0m17:01:46.991049 [debug] [Thread-1 (]: On test.ottawa_housing.not_null_mart_housing_affordability_annual_median_after_tax_income.8a2a25b47a: /* {"app": "dbt", "dbt_version": "1.12.6", "profile_name": "ottawa_housing", "target_name": "dev", "node_id": "test.ottawa_housing.not_null_mart_housing_affordability_annual_median_after_tax_income.8a2a25b47a"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select annual_median_after_tax_income
+from "ottawa_housing"."main"."mart_housing_affordability"
+where annual_median_after_tax_income is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m17:01:46.993170 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m17:01:46.994979 [debug] [Thread-1 (]: On test.ottawa_housing.not_null_mart_housing_affordability_annual_median_after_tax_income.8a2a25b47a: ROLLBACK
+[0m17:01:46.995953 [debug] [Thread-1 (]: On test.ottawa_housing.not_null_mart_housing_affordability_annual_median_after_tax_income.8a2a25b47a: Close
+[0m17:01:46.997190 [info ] [Thread-1 (]: 22 of 25 PASS not_null_mart_housing_affordability_annual_median_after_tax_income  [[32mPASS[0m in 0.03s]
+[0m17:01:46.998650 [debug] [Thread-1 (]: Finished running node test.ottawa_housing.not_null_mart_housing_affordability_annual_median_after_tax_income.8a2a25b47a
+[0m17:01:46.999209 [debug] [Thread-1 (]: Began running node test.ottawa_housing.not_null_mart_housing_affordability_reference_year.b71c9b90a5
+[0m17:01:46.999867 [info ] [Thread-1 (]: 23 of 25 START test not_null_mart_housing_affordability_reference_year ......... [RUN]
+[0m17:01:47.000931 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.ottawa_housing.not_null_mart_housing_affordability_annual_median_after_tax_income.8a2a25b47a, now test.ottawa_housing.not_null_mart_housing_affordability_reference_year.b71c9b90a5)
+[0m17:01:47.001676 [debug] [Thread-1 (]: Began compiling node test.ottawa_housing.not_null_mart_housing_affordability_reference_year.b71c9b90a5
+[0m17:01:47.008404 [debug] [Thread-1 (]: Writing injected SQL for node "test.ottawa_housing.not_null_mart_housing_affordability_reference_year.b71c9b90a5"
+[0m17:01:47.010389 [debug] [Thread-1 (]: Began executing node test.ottawa_housing.not_null_mart_housing_affordability_reference_year.b71c9b90a5
+[0m17:01:47.012215 [debug] [Thread-1 (]: Writing runtime sql for node "test.ottawa_housing.not_null_mart_housing_affordability_reference_year.b71c9b90a5"
+[0m17:01:47.014348 [debug] [Thread-1 (]: Using duckdb connection "test.ottawa_housing.not_null_mart_housing_affordability_reference_year.b71c9b90a5"
+[0m17:01:47.015038 [debug] [Thread-1 (]: On test.ottawa_housing.not_null_mart_housing_affordability_reference_year.b71c9b90a5: BEGIN
+[0m17:01:47.015634 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m17:01:47.016737 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m17:01:47.017358 [debug] [Thread-1 (]: Using duckdb connection "test.ottawa_housing.not_null_mart_housing_affordability_reference_year.b71c9b90a5"
+[0m17:01:47.017885 [debug] [Thread-1 (]: On test.ottawa_housing.not_null_mart_housing_affordability_reference_year.b71c9b90a5: /* {"app": "dbt", "dbt_version": "1.12.6", "profile_name": "ottawa_housing", "target_name": "dev", "node_id": "test.ottawa_housing.not_null_mart_housing_affordability_reference_year.b71c9b90a5"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select reference_year
+from "ottawa_housing"."main"."mart_housing_affordability"
+where reference_year is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m17:01:47.020350 [debug] [Thread-1 (]: SQL status: OK in 0.002 seconds
+[0m17:01:47.022381 [debug] [Thread-1 (]: On test.ottawa_housing.not_null_mart_housing_affordability_reference_year.b71c9b90a5: ROLLBACK
+[0m17:01:47.023462 [debug] [Thread-1 (]: On test.ottawa_housing.not_null_mart_housing_affordability_reference_year.b71c9b90a5: Close
+[0m17:01:47.024370 [info ] [Thread-1 (]: 23 of 25 PASS not_null_mart_housing_affordability_reference_year ............... [[32mPASS[0m in 0.02s]
+[0m17:01:47.025435 [debug] [Thread-1 (]: Finished running node test.ottawa_housing.not_null_mart_housing_affordability_reference_year.b71c9b90a5
+[0m17:01:47.025844 [debug] [Thread-1 (]: Began running node test.ottawa_housing.not_null_mart_housing_affordability_rent_burden_percent.3286690a2a
+[0m17:01:47.026274 [info ] [Thread-1 (]: 24 of 25 START test not_null_mart_housing_affordability_rent_burden_percent .... [RUN]
+[0m17:01:47.026946 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.ottawa_housing.not_null_mart_housing_affordability_reference_year.b71c9b90a5, now test.ottawa_housing.not_null_mart_housing_affordability_rent_burden_percent.3286690a2a)
+[0m17:01:47.027274 [debug] [Thread-1 (]: Began compiling node test.ottawa_housing.not_null_mart_housing_affordability_rent_burden_percent.3286690a2a
+[0m17:01:47.036036 [debug] [Thread-1 (]: Writing injected SQL for node "test.ottawa_housing.not_null_mart_housing_affordability_rent_burden_percent.3286690a2a"
+[0m17:01:47.037824 [debug] [Thread-1 (]: Began executing node test.ottawa_housing.not_null_mart_housing_affordability_rent_burden_percent.3286690a2a
+[0m17:01:47.039688 [debug] [Thread-1 (]: Writing runtime sql for node "test.ottawa_housing.not_null_mart_housing_affordability_rent_burden_percent.3286690a2a"
+[0m17:01:47.041568 [debug] [Thread-1 (]: Using duckdb connection "test.ottawa_housing.not_null_mart_housing_affordability_rent_burden_percent.3286690a2a"
+[0m17:01:47.042003 [debug] [Thread-1 (]: On test.ottawa_housing.not_null_mart_housing_affordability_rent_burden_percent.3286690a2a: BEGIN
+[0m17:01:47.042303 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m17:01:47.043271 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m17:01:47.043811 [debug] [Thread-1 (]: Using duckdb connection "test.ottawa_housing.not_null_mart_housing_affordability_rent_burden_percent.3286690a2a"
+[0m17:01:47.044147 [debug] [Thread-1 (]: On test.ottawa_housing.not_null_mart_housing_affordability_rent_burden_percent.3286690a2a: /* {"app": "dbt", "dbt_version": "1.12.6", "profile_name": "ottawa_housing", "target_name": "dev", "node_id": "test.ottawa_housing.not_null_mart_housing_affordability_rent_burden_percent.3286690a2a"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select rent_burden_percent
+from "ottawa_housing"."main"."mart_housing_affordability"
+where rent_burden_percent is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m17:01:47.045888 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m17:01:47.048127 [debug] [Thread-1 (]: On test.ottawa_housing.not_null_mart_housing_affordability_rent_burden_percent.3286690a2a: ROLLBACK
+[0m17:01:47.049383 [debug] [Thread-1 (]: On test.ottawa_housing.not_null_mart_housing_affordability_rent_burden_percent.3286690a2a: Close
+[0m17:01:47.050096 [info ] [Thread-1 (]: 24 of 25 PASS not_null_mart_housing_affordability_rent_burden_percent .......... [[32mPASS[0m in 0.02s]
+[0m17:01:47.051354 [debug] [Thread-1 (]: Finished running node test.ottawa_housing.not_null_mart_housing_affordability_rent_burden_percent.3286690a2a
+[0m17:01:47.052107 [debug] [Thread-1 (]: Began running node test.ottawa_housing.not_null_mart_housing_affordability_rent_value.06f4c31a6b
+[0m17:01:47.052714 [info ] [Thread-1 (]: 25 of 25 START test not_null_mart_housing_affordability_rent_value ............. [RUN]
+[0m17:01:47.053432 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.ottawa_housing.not_null_mart_housing_affordability_rent_burden_percent.3286690a2a, now test.ottawa_housing.not_null_mart_housing_affordability_rent_value.06f4c31a6b)
+[0m17:01:47.053743 [debug] [Thread-1 (]: Began compiling node test.ottawa_housing.not_null_mart_housing_affordability_rent_value.06f4c31a6b
+[0m17:01:47.059292 [debug] [Thread-1 (]: Writing injected SQL for node "test.ottawa_housing.not_null_mart_housing_affordability_rent_value.06f4c31a6b"
+[0m17:01:47.060927 [debug] [Thread-1 (]: Began executing node test.ottawa_housing.not_null_mart_housing_affordability_rent_value.06f4c31a6b
+[0m17:01:47.063318 [debug] [Thread-1 (]: Writing runtime sql for node "test.ottawa_housing.not_null_mart_housing_affordability_rent_value.06f4c31a6b"
+[0m17:01:47.065663 [debug] [Thread-1 (]: Using duckdb connection "test.ottawa_housing.not_null_mart_housing_affordability_rent_value.06f4c31a6b"
+[0m17:01:47.066429 [debug] [Thread-1 (]: On test.ottawa_housing.not_null_mart_housing_affordability_rent_value.06f4c31a6b: BEGIN
+[0m17:01:47.066949 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m17:01:47.068344 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m17:01:47.068952 [debug] [Thread-1 (]: Using duckdb connection "test.ottawa_housing.not_null_mart_housing_affordability_rent_value.06f4c31a6b"
+[0m17:01:47.069448 [debug] [Thread-1 (]: On test.ottawa_housing.not_null_mart_housing_affordability_rent_value.06f4c31a6b: /* {"app": "dbt", "dbt_version": "1.12.6", "profile_name": "ottawa_housing", "target_name": "dev", "node_id": "test.ottawa_housing.not_null_mart_housing_affordability_rent_value.06f4c31a6b"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select rent_value
+from "ottawa_housing"."main"."mart_housing_affordability"
+where rent_value is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m17:01:47.071679 [debug] [Thread-1 (]: SQL status: OK in 0.002 seconds
+[0m17:01:47.073285 [debug] [Thread-1 (]: On test.ottawa_housing.not_null_mart_housing_affordability_rent_value.06f4c31a6b: ROLLBACK
+[0m17:01:47.074026 [debug] [Thread-1 (]: On test.ottawa_housing.not_null_mart_housing_affordability_rent_value.06f4c31a6b: Close
+[0m17:01:47.074682 [info ] [Thread-1 (]: 25 of 25 PASS not_null_mart_housing_affordability_rent_value ................... [[32mPASS[0m in 0.02s]
+[0m17:01:47.075664 [debug] [Thread-1 (]: Finished running node test.ottawa_housing.not_null_mart_housing_affordability_rent_value.06f4c31a6b
+[0m17:01:47.077608 [debug] [MainThread]: Using duckdb connection "master"
+[0m17:01:47.078271 [debug] [MainThread]: On master: BEGIN
+[0m17:01:47.078824 [debug] [MainThread]: Opening a new connection, currently in state closed
+[0m17:01:47.079819 [debug] [MainThread]: SQL status: OK in 0.001 seconds
+[0m17:01:47.080248 [debug] [MainThread]: On master: COMMIT
+[0m17:01:47.080679 [debug] [MainThread]: Using duckdb connection "master"
+[0m17:01:47.081067 [debug] [MainThread]: On master: COMMIT
+[0m17:01:47.082146 [debug] [MainThread]: SQL status: OK in 0.001 seconds
+[0m17:01:47.082899 [debug] [MainThread]: On master: Close
+[0m17:01:47.083870 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m17:01:47.084476 [debug] [MainThread]: Connection 'create_ottawa_housing_main' was properly closed.
+[0m17:01:47.084973 [debug] [MainThread]: Connection 'list_ottawa_housing_main' was properly closed.
+[0m17:01:47.085520 [debug] [MainThread]: Connection 'test.ottawa_housing.not_null_mart_housing_affordability_rent_value.06f4c31a6b' was properly closed.
+[0m17:01:47.086229 [info ] [MainThread]: 
+[0m17:01:47.086908 [info ] [MainThread]: Finished running 5 table models, 20 data tests in 0 hours 0 minutes and 7.73 seconds (7.73s).
+[0m17:01:47.090590 [debug] [MainThread]: Command end result
+[0m17:01:47.121561 [debug] [MainThread]: Wrote artifact WritableManifest to dbt_project\target\manifest.json
+[0m17:01:47.125788 [debug] [MainThread]: Wrote artifact SemanticManifest to dbt_project\target\semantic_manifest.json
+[0m17:01:47.129125 [debug] [MainThread]: Wrote artifact OsiDocument to dbt_project\target\osi_document.json
+[0m17:01:47.138328 [debug] [MainThread]: Wrote artifact RunExecutionResult to dbt_project\target\run_results.json
+[0m17:01:47.138715 [info ] [MainThread]: 
+[0m17:01:47.139256 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m17:01:47.139749 [info ] [MainThread]: 
+[0m17:01:47.140197 [info ] [MainThread]: Done. PASS=25 WARN=0 ERROR=0 SKIP=0 NO-OP=0 REUSED=0 TOTAL=25
+[0m17:01:47.141773 [debug] [MainThread]: Command `dbt build` succeeded at 17:01:47.141626 after 14.14 seconds
+[0m17:01:47.142118 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DA429C4F30>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DA42713D90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DA43607DD0>]}
+[0m17:01:47.142442 [debug] [MainThread]: Flushing usage events
+[0m17:01:48.061314 [debug] [MainThread]: An error was encountered while trying to flush usage events

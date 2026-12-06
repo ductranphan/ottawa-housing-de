@@ -1,7 +1,12 @@
 
+    
+
+    create  table
+      "ottawa_housing"."main"."stg_income__dbt_tmp"
   
-  create view "ottawa_housing"."main"."stg_income__dbt_tmp" as (
-    select
+    
+    as (
+      select
     cast(reference_year as integer) as reference_year,
     cast(geography as varchar) as geography,
     cast(income_concept as varchar) as income_concept,
@@ -13,4 +18,6 @@
 from read_parquet(
     'data/bronze/statcan/income/income.parquet'
 )
-  );
+    );
+    
+  

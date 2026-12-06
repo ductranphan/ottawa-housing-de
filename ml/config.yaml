@@ -1,0 +1,7 @@
+horizon_years: 1  # predict next year rent-growth value
+min_train_years: 5  # backtest the last 5 historical years that are available
+interval_quantiles: [0.1, 0.9]  # 10-90th percentile
+promotion_margin: 0.02  # canidate must improve MAE by at least 2% relative to strongest baseline
+random_seed: 42  # make seeded models deterministic
+plausible_growth_range_pp: [-10, 25]  # acceptable growth range in percentage point
+psi_warn_threshold: 0.2  # drift warning threshold

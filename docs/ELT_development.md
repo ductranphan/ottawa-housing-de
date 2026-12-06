@@ -42,8 +42,13 @@ ottawa-housing-de/
 ├── .github/
 │   └── workflows/
 │       └── ci.yml
-├── ELT/
-│   └── ELT_development.md
+├── docs/
+│   ├── ELT_development.md
+│   └── ml/
+│       ├── PLAN_forecasting_mlops.md
+│       └── data_audit.md
+├── powerbi/
+│   └── Dashboard.pbix
 ├── dagster_project/
 │   ├── requirements.txt
 │   └── dagster_project/
